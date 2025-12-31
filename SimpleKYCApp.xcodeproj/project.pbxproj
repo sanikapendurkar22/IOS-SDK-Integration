@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA63D52FF2BD8FA38B8CB065 /* Pods_SimpleKYCApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB62C2CB60CCE29DF4D0ADC4 /* Pods_SimpleKYCApp.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		30ACEEFF2F0039FD0016F4D4 /* SimpleKYCApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleKYCApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F52EFEB353F726B9DE23014 /* Pods-SimpleKYCApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SimpleKYCApp.debug.xcconfig"; path = "Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp.debug.xcconfig"; sourceTree = "<group>"; };
+		80F2F7BA4D45BD30F9DC6590 /* Pods-SimpleKYCApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SimpleKYCApp.release.xcconfig"; path = "Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp.release.xcconfig"; sourceTree = "<group>"; };
+		EB62C2CB60CCE29DF4D0ADC4 /* Pods_SimpleKYCApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SimpleKYCApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,6 +43,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA63D52FF2BD8FA38B8CB065 /* Pods_SimpleKYCApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,6 +55,8 @@
 			children = (
 				30ACEF012F0039FD0016F4D4 /* SimpleKYCApp */,
 				30ACEF002F0039FD0016F4D4 /* Products */,
+				F84C46DDF33D0F29E3A9E6A7 /* Pods */,
+				7F41E299FFC33DA494E58745 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +68,23 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		7F41E299FFC33DA494E58745 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EB62C2CB60CCE29DF4D0ADC4 /* Pods_SimpleKYCApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F84C46DDF33D0F29E3A9E6A7 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7F52EFEB353F726B9DE23014 /* Pods-SimpleKYCApp.debug.xcconfig */,
+				80F2F7BA4D45BD30F9DC6590 /* Pods-SimpleKYCApp.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,9 +92,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 30ACEF122F0039FE0016F4D4 /* Build configuration list for PBXNativeTarget "SimpleKYCApp" */;
 			buildPhases = (
+				3D12C2A7F94BE8FF2676CE0D /* [CP] Check Pods Manifest.lock */,
 				30ACEEFB2F0039FD0016F4D4 /* Sources */,
 				30ACEEFC2F0039FD0016F4D4 /* Frameworks */,
 				30ACEEFD2F0039FD0016F4D4 /* Resources */,
+				63D76CE8A5E7DAB7CEC0822B /* [CP] Embed Pods Frameworks */,
+				F74AF3C64729983B972F1A8F /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -77,8 +107,6 @@
 				30ACEF012F0039FD0016F4D4 /* SimpleKYCApp */,
 			);
 			name = SimpleKYCApp;
-			packageProductDependencies = (
-			);
 			productName = SimpleKYCApp;
 			productReference = 30ACEEFF2F0039FD0016F4D4 /* SimpleKYCApp.app */;
 			productType = "com.apple.product-type.application";
@@ -127,6 +155,73 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		3D12C2A7F94BE8FF2676CE0D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SimpleKYCApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		63D76CE8A5E7DAB7CEC0822B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F74AF3C64729983B972F1A8F /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		30ACEEFB2F0039FD0016F4D4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -140,6 +235,7 @@
 /* Begin XCBuildConfiguration section */
 		30ACEF132F0039FE0016F4D4 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F52EFEB353F726B9DE23014 /* Pods-SimpleKYCApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -172,6 +268,7 @@
 		};
 		30ACEF142F0039FE0016F4D4 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 80F2F7BA4D45BD30F9DC6590 /* Pods-SimpleKYCApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -240,7 +337,7 @@
 				DEVELOPMENT_TEAM = C8875QH2NG;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -304,7 +401,7 @@
 				DEVELOPMENT_TEAM = C8875QH2NG;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;

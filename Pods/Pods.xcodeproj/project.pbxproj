@@ -1,0 +1,1762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		433594BA7167A32AD677F48785129001 /* HyperSnapSDK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = ED118D34889DA82CC37D62F5FFC66925 /* Build configuration list for PBXAggregateTarget "HyperSnapSDK" */;
+			buildPhases = (
+				3C6573D604D8E282055C2FB95EB94F7B /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = HyperSnapSDK;
+		};
+		472FEC22D6CD55297792C488F8DB20E2 /* HyperKYC */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 61EA72E692AA3E8A7EF97C6D8CB3FF65 /* Build configuration list for PBXAggregateTarget "HyperKYC" */;
+			buildPhases = (
+				593695400A6215B11919819945F7BFBB /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				60AF5ACFA84C8E985B6DB1A0983BF6FA /* PBXTargetDependency */,
+				DC0F68EABA7E54B6FD17E6ACA733D2B5 /* PBXTargetDependency */,
+				33168503B60307BCB2B2219A528DF9A2 /* PBXTargetDependency */,
+			);
+			name = HyperKYC;
+		};
+		6D8BEE0D8F3EBF73E39C65D7634EB2CA /* HVCrashGuard */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = C1705A6C495E7DC5548F0616C1DF7EED /* Build configuration list for PBXAggregateTarget "HVCrashGuard" */;
+			buildPhases = (
+				30163D8801A99E8372975E6E45367C8E /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+			);
+			name = HVCrashGuard;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		0036D8EB446BCE68E9D3E4A9E4A0348E /* MDCBaseTextField.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C9226D4347BD36307DDB882D9CF68AD /* MDCBaseTextField.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		02FDF0BB1D4CF7DF1B0A2FB6275BCCA7 /* MDCTextControlStyleOutlined.m in Sources */ = {isa = PBXBuildFile; fileRef = EF93802C5ED61ED47FAF9C938CB0F9FE /* MDCTextControlStyleOutlined.m */; };
+		0897BCB742282806A19E1FEB4CF65A36 /* MDCTextControlTextField.h in Headers */ = {isa = PBXBuildFile; fileRef = E0044ABB74460E306774A2E81C603F6B /* MDCTextControlTextField.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		12561D6E7807CE8D3B5240E3F411017A /* Pods-SimpleKYCApp-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8394476DAD28F5D20D38AB68E7B47ADD /* Pods-SimpleKYCApp-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		12A008C2230A6B15A0B156D5C63590A8 /* MDCAvailability.h in Headers */ = {isa = PBXBuildFile; fileRef = 4AFEEA68D4FA96703B26B8CFED488B58 /* MDCAvailability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		16AF213C8D78750278C82A1F08D6385F /* MDCBaseTextAreaLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = C42DE45D2711AE6DFE747BCB86EE51D5 /* MDCBaseTextAreaLayout.m */; };
+		18C37D959261292BB484BBE950F63C35 /* NSString+MaterialBidi.h in Headers */ = {isa = PBXBuildFile; fileRef = A1F5101A4746D59D27F58F7B35654E70 /* NSString+MaterialBidi.h */; };
+		1F5586BB80487B186A75FC93D9104F37 /* MDCTextControlLabelAnimation.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B7F43C1803CDBC4F5980659BE117A4E /* MDCTextControlLabelAnimation.m */; };
+		20CB4F1A1BAF06AF4FD3CCA106FE868A /* MDFInternationalization.h in Headers */ = {isa = PBXBuildFile; fileRef = 9DEE55B41E72A4EFC7C0894DAE3E276C /* MDFInternationalization.h */; };
+		2327EADCDDAF33B2E79B7E3DD5D0ACF5 /* MDCTextControlAssistiveLabelView.m in Sources */ = {isa = PBXBuildFile; fileRef = 679878CC814BAB7AEF71C8D1FF252C25 /* MDCTextControlAssistiveLabelView.m */; };
+		2A8BFB08C2A9D2C22AF3813A8C2CDBC2 /* MDCTextControl.h in Headers */ = {isa = PBXBuildFile; fileRef = F96F5539B654E59ACBBAE935B89B4FC4 /* MDCTextControl.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2C7D3C2B7417056441AAA797A14BBB78 /* NSString+MaterialBidi.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = A1F5101A4746D59D27F58F7B35654E70 /* NSString+MaterialBidi.h */; };
+		2E1327A6E5469366D752229C4B3CAB2A /* MaterialTextControlsPrivate+Shared.h in Headers */ = {isa = PBXBuildFile; fileRef = 4E0703BD6983929C5E5EDDD0030FB8F8 /* MaterialTextControlsPrivate+Shared.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2F9ACB17801005D3CA7F8E0A55AE010D /* MDCTextControlVerticalPositioningReferenceOutlined.h in Headers */ = {isa = PBXBuildFile; fileRef = 72C4B3E630A14B526D66DE3A04EA6FB6 /* MDCTextControlVerticalPositioningReferenceOutlined.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		303D25514AE53A42C432A9B02BF24A4D /* MDCTextControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 992943CE621106CAD49742EA23F7CC55 /* MDCTextControl.m */; };
+		3406432755F9342C56EDBAC43D465D38 /* MDFRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = 522F04AFBCEB0B28DD7DB22FA13FE5CB /* MDFRTL.m */; };
+		34B450ACDFA8AD095CEB503411F124D4 /* MDCTextControlVerticalPositioningReferenceBase.h in Headers */ = {isa = PBXBuildFile; fileRef = B0347711E7E163725C413145FBDF78E3 /* MDCTextControlVerticalPositioningReferenceBase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		35A3A13DB7D5B7FD54E2E9046C3FF9D1 /* MDCTextControlHorizontalPositioningReference.m in Sources */ = {isa = PBXBuildFile; fileRef = 572C9A0ABE85D646C0EBD35BF18F59CB /* MDCTextControlHorizontalPositioningReference.m */; };
+		35DEE824216C5DEF0C4F404339E85E4F /* MDCOutlinedTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = A13145E9CE0CEBCCEBFCD79119B6E8CF /* MDCOutlinedTextField.m */; };
+		39BC09F3B0B33682AA1FA5C74401D2EE /* MaterialTextControls+Enums.h in Headers */ = {isa = PBXBuildFile; fileRef = 6520D10859F9FF41E1E3334AF6F6EAE6 /* MaterialTextControls+Enums.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		39BF890C59D7F267F89160F61CCE2AB3 /* MDFRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = E7C6468B0BDB1DB251FF4E62C26C6919 /* MDFRTL.h */; };
+		41D1F90E43678D5E490D9D6751C42A63 /* UIBezierPath+MDCTextControlStyle.h in Headers */ = {isa = PBXBuildFile; fileRef = CF25ED8D84CD3634D32E040E38891505 /* UIBezierPath+MDCTextControlStyle.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		42D360BCE3AD44E82EA3E3C3D3CA43DC /* MDCBaseTextAreaTextView.h in Headers */ = {isa = PBXBuildFile; fileRef = 678CEBBC387401C4296C60A109AB2A99 /* MDCBaseTextAreaTextView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		447925A1D78437C82076B8053B48AF03 /* MDFInternationalization-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B2588E74A999D2BA530205E94453B341 /* MDFInternationalization-dummy.m */; };
+		4660E52E5F80332DC72BE138E1CD1D42 /* MDCTextControlTextFieldSideViewAlignment.h in Headers */ = {isa = PBXBuildFile; fileRef = 34E75B7A2B66F46D1DFC9FC72EB1284E /* MDCTextControlTextFieldSideViewAlignment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46F8BA06A7AA02E039F4D80372D83E73 /* MDCTextControlAssistiveLabelDrawPriority.h in Headers */ = {isa = PBXBuildFile; fileRef = 5ADC25F24BA1E925C314286F4FFDEC0C /* MDCTextControlAssistiveLabelDrawPriority.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		484AF7EC741FC28FCB932D8B983865AC /* MDCTextControlLabelBehavior.h in Headers */ = {isa = PBXBuildFile; fileRef = 25197E2B7397A78C17415710A2752A7E /* MDCTextControlLabelBehavior.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4B0F5538B4225CB225C665FEE9B824BE /* MDCTextControlPlaceholderSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 51A22DA005D64A38CE7078C6B871A0AE /* MDCTextControlPlaceholderSupport.m */; };
+		4CF6D9062D7B36F1E353F2954D990A31 /* MaterialAnimationTiming.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DF3F8A37172B413A4E47AE3453DC71A /* MaterialAnimationTiming.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4EDBFE4778AD0702C25D0F68C884FF88 /* UIView+MDCTimingFunction.m in Sources */ = {isa = PBXBuildFile; fileRef = 75B50DF5CEE74EAF8378305A19AD39E6 /* UIView+MDCTimingFunction.m */; };
+		4F6F439D40C3F7CC742903638D84E54D /* MDCTextControlHorizontalPositioning.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D96BEBF5FCF589499874310357C5C01 /* MDCTextControlHorizontalPositioning.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		50DA259D3B5FA5023A97BCECA77825D7 /* MDCTextControlVerticalPositioningReferenceOutlined.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F6DC8C47DA3AE49EE1B6AC53B9C9998 /* MDCTextControlVerticalPositioningReferenceOutlined.m */; };
+		544B1CDBA6A64A4625CD016CBC7C05C8 /* MDCTextControlPlaceholderSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = 83C5987CFDABBF4F5EFD4AE5184D7837 /* MDCTextControlPlaceholderSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5C747C402DCBC0CDF01E4E0725CDE4F1 /* UIImage+MaterialRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 6475CCA67A8BC9C4BA1B608A2F59C2AC /* UIImage+MaterialRTL.h */; };
+		5E177A86169012FB8A6ACAEDF4088A8E /* MDCBaseTextArea.h in Headers */ = {isa = PBXBuildFile; fileRef = A616682222E7ABCDE1F912CBCF2D30F8 /* MDCBaseTextArea.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5E72029E8A7068ED5361DDC70B716E28 /* MDCTextControlState.m in Sources */ = {isa = PBXBuildFile; fileRef = B31B39B42C498E2BB3E2F0347D7E280B /* MDCTextControlState.m */; };
+		5F50C913C7D423523F165DD49B5E1EA4 /* MaterialTextControlsPrivate+BaseStyle.h in Headers */ = {isa = PBXBuildFile; fileRef = 14F4BFDBE18D56F784830BD7780AAADD /* MaterialTextControlsPrivate+BaseStyle.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		62F1D5BE4500275A1B913BC8A6AF76EB /* MDCTextControlVerticalPositioningReferenceBase.m in Sources */ = {isa = PBXBuildFile; fileRef = 316C273E06DC9A98CF33B49A08DEC63F /* MDCTextControlVerticalPositioningReferenceBase.m */; };
+		66167E1B92026C83B54D7197FA8E1F37 /* MDCTextControlHorizontalPositioningReference.h in Headers */ = {isa = PBXBuildFile; fileRef = CE7FFA9FD3225CDDA3F51E0A0417380A /* MDCTextControlHorizontalPositioningReference.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6A33EE14B5AF3899BD8AE8C0EB38E2E5 /* MaterialTextControls+OutlinedTextFields.h in Headers */ = {isa = PBXBuildFile; fileRef = 3321268E51BE8F83EE57328A1F7C4703 /* MaterialTextControls+OutlinedTextFields.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6B903EFD098A3C8AE4BB9942DA1E0F3D /* MDCBaseTextFieldLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = 230E333CFD15ABF920B6B7E2A59842C9 /* MDCBaseTextFieldLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6C92E67A71C2F121E706599A4F4542E9 /* Pods-SimpleKYCApp-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 56CA648A51DE2B49AF670F3AC20E4AC1 /* Pods-SimpleKYCApp-dummy.m */; };
+		6E961E828600AC1072C2584F2EF8526A /* MDCTextControlSideViewSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 64F57A8C77D4D00F53F634C3BFBFAED4 /* MDCTextControlSideViewSupport.m */; };
+		6F6F3F6A9885D924FEFA9AF1CE888E67 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		70122EE14C3E73FB4B4E49FED9431899 /* MDCBaseTextAreaDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 5A9013344A656D84799D8ED8499E7104 /* MDCBaseTextAreaDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		73E896813B32DE5C8E360159D6B7FA3A /* NSLocale+MaterialRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = B7CFAA6A7EC2C99DB1630273F729130A /* NSLocale+MaterialRTL.h */; };
+		73F9C009F9544CF08756930700AE7E17 /* MDFInternationalization.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 9DEE55B41E72A4EFC7C0894DAE3E276C /* MDFInternationalization.h */; };
+		748E25F5CD4880B6D9C09BD8A102339B /* MDCTextControlStyleBase.m in Sources */ = {isa = PBXBuildFile; fileRef = AF7DD40BFB9B2F38EAD431B58C8F7C9B /* MDCTextControlStyleBase.m */; };
+		757505EB35FA238227EF6144EBC167E8 /* MaterialTextControlsPrivate+OutlinedStyle.h in Headers */ = {isa = PBXBuildFile; fileRef = 60009BEB9EE89088059588B7BBAF4C79 /* MaterialTextControlsPrivate+OutlinedStyle.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		77DEDACC53474B09BA18ED8AF34D67E2 /* MDCTextControlLabelAnimation.h in Headers */ = {isa = PBXBuildFile; fileRef = C17041218EE3AB57EA5141BD57D321A5 /* MDCTextControlLabelAnimation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		79B7BD6193C4DCE292FECCD7C630B562 /* NSLocale+MaterialRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = B7CFAA6A7EC2C99DB1630273F729130A /* NSLocale+MaterialRTL.h */; };
+		7B48A67B66C0259F452B2AC361405087 /* MDCTextControlLabelSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = A31B3C82584144FB8A9B044B2BA3B23A /* MDCTextControlLabelSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7BBC08D0CF0DB40E445DEEB862A6FDE3 /* MDCOutlinedTextArea.h in Headers */ = {isa = PBXBuildFile; fileRef = 979FC93447238554DB2EB4FC8CA1ADE6 /* MDCOutlinedTextArea.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		81E71BC148A6173C209A05DDABDAFA18 /* MaterialAvailability.h in Headers */ = {isa = PBXBuildFile; fileRef = 657E488074227A4FBDB3C57DA4952826 /* MaterialAvailability.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8AC5BF962E222E146E8C106341E6A9EB /* MDFInternationalization-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2ADBC9B5911BCD5C89C623FA879791CC /* MDFInternationalization-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8D42B3038AF5BE6E2D7BC7EA4CCC2064 /* MDCTextControlStyleBase.h in Headers */ = {isa = PBXBuildFile; fileRef = 3A5B395656B92223A22FF411540DC1F2 /* MDCTextControlStyleBase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8E54BF4450D01F6B04600D17E8BF332F /* MDCTextControlStyleOutlined.h in Headers */ = {isa = PBXBuildFile; fileRef = CA474499E169FE233973DBD281C4FDD3 /* MDCTextControlStyleOutlined.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8F41FFA6B93B63238DF9ED8E105922DC /* MDCTextControlAssistiveLabelViewLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 21F9D3C03E62B784047C3BBA6ED6BFDA /* MDCTextControlAssistiveLabelViewLayout.m */; };
+		935872AA0F7E17AE9CBA7C03DC917D71 /* UIView+MDCTimingFunction.h in Headers */ = {isa = PBXBuildFile; fileRef = 10427C8994C69D4BBCEE20479AB3EEE7 /* UIView+MDCTimingFunction.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A11CA3D7CD018CC02416BBB603F7078E /* MDCTextControlColorViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = DBC19499A5324AC3C94E50FDDE49B77B /* MDCTextControlColorViewModel.m */; };
+		A18A5057F1999579BDC94EF6F76A1C88 /* UIImage+MaterialRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = 6475CCA67A8BC9C4BA1B608A2F59C2AC /* UIImage+MaterialRTL.h */; };
+		A462ED2318B9E3BF4A968596B980368A /* MaterialMathDummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F981E2F1EDCAD6B55D1E4BD95E84D399 /* MaterialMathDummy.m */; };
+		A5FB1F4E927F1754D28A17CB750B73B8 /* UIBezierPath+MDCTextControlStyle.m in Sources */ = {isa = PBXBuildFile; fileRef = D0543C4DD7580F64A6B5111E151B78E8 /* UIBezierPath+MDCTextControlStyle.m */; };
+		A9ADF32E47914CD33E594B048639231B /* UIView+MaterialRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = A7EB32E4F130064E61DE651756FC7787 /* UIView+MaterialRTL.m */; };
+		AA474704CBF927F48EBAAEFCA03A6C13 /* MDCTextControlColorViewModel.h in Headers */ = {isa = PBXBuildFile; fileRef = FCF413870652608E3EAC4218614DF368 /* MDCTextControlColorViewModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B0F5946832EA2A23B65A9423AAD5AA80 /* MDCBaseTextAreaTextView.m in Sources */ = {isa = PBXBuildFile; fileRef = D2F0E4AE087A37BADE3E58FDD245F62B /* MDCBaseTextAreaTextView.m */; };
+		B23156209AEC342C1535F1577845F899 /* MDCBaseTextFieldLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = D33CA765EA5D4BA2626B4A359FE58A0F /* MDCBaseTextFieldLayout.m */; };
+		B3D0F085FFACAD79155AC9868EBBCC2A /* MDCBaseTextFieldDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 3B85B138869197B635EE8ACB4F46F7D6 /* MDCBaseTextFieldDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B44EC47EA5D369C948FF86442EB92994 /* MDCTextControlSideViewSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = 88FE1E2ED20DE49FF9F27A25800996C9 /* MDCTextControlSideViewSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B45022DA466D97DA5DDFD7B86F390083 /* MDCTextControlAssistiveLabelView.h in Headers */ = {isa = PBXBuildFile; fileRef = 191338A816C2CFC9E0478DD825F52872 /* MDCTextControlAssistiveLabelView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B5E180EADE2AE10A0B6FD2353E22E521 /* MaterialComponents-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 434FAC0AAABFE16D7B5631DB42ABB6A4 /* MaterialComponents-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B6784CBF71413D878372B91C163CDDFA /* MaterialComponents-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B6B570CBDAA147DDC63B0A44E76264EC /* MaterialComponents-dummy.m */; };
+		B7D714B426BDDB5FE5CF3D37A998482E /* MDCTextControlGradientManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 53D63B25278F3B68D5390D5DEDB66236 /* MDCTextControlGradientManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BC2760F02FD81177ADC385E881EE3508 /* MDCTextControlLabelSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 7ED867AD88DF6EB46E94195515F6FAEC /* MDCTextControlLabelSupport.m */; };
+		BD1925B8C875728272ACBA7526F27D80 /* MDCOutlinedTextArea.m in Sources */ = {isa = PBXBuildFile; fileRef = 809DA41AD7EA22682AD606F4A7F220B5 /* MDCOutlinedTextArea.m */; };
+		CA105608589085F6A929B6CDFDF4C3F8 /* UIView+MaterialRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 92A1BA4847AAE35F4F2BD5921A471CBE /* UIView+MaterialRTL.h */; };
+		D24589BE9BA40ACF8E235E6D063EAD82 /* MDCBaseTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 888A713716AFF2BF3E1288B1CEE44C1B /* MDCBaseTextField.m */; };
+		D3074176C0992017FAE765C14F269A35 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		D5AA925A30C82E00899D5C61529328C9 /* MDCBaseTextArea.m in Sources */ = {isa = PBXBuildFile; fileRef = 792134FEC5DE747385E497952482F3B4 /* MDCBaseTextArea.m */; };
+		D653540F315B12E397FB05F441FF38EB /* UIImage+MaterialRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = CDB086BD1A904AA4AB6DCC74AFEC4203 /* UIImage+MaterialRTL.m */; };
+		D6C8522146813904BBED340F5614478F /* MDCBaseTextAreaLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = 83B6801B86EAD30CE74B8C1D7DEF3D1D /* MDCBaseTextAreaLayout.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D99EDD9D1680FCF57B98B3D825744234 /* MaterialTextControlsPrivate+TextFields.h in Headers */ = {isa = PBXBuildFile; fileRef = BB979DAED24B580654021F5AE8B875CA /* MaterialTextControlsPrivate+TextFields.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DCC8D423840D355C287A20318C70EB68 /* UIView+MaterialRTL.h in Headers */ = {isa = PBXBuildFile; fileRef = 92A1BA4847AAE35F4F2BD5921A471CBE /* UIView+MaterialRTL.h */; };
+		DD288E2233505B4ABC49AF17651028DF /* MaterialTextControls+BaseTextFields.h in Headers */ = {isa = PBXBuildFile; fileRef = 0150727E4F32AED259C715919E1568F4 /* MaterialTextControls+BaseTextFields.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DF189CE716D9054357FE3F718C48C033 /* MDCOutlinedTextField.h in Headers */ = {isa = PBXBuildFile; fileRef = C041506C4439D4C832E1BBCDF7D02928 /* MDCOutlinedTextField.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E48DF8AE974BF013BB3185DCC7D12952 /* MaterialTextControls+OutlinedTextAreas.h in Headers */ = {isa = PBXBuildFile; fileRef = 687D1D24B4C311C79A3769D6D540C5B7 /* MaterialTextControls+OutlinedTextAreas.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EAFA80ECF3539BDD7D7B091B95E9C80E /* NSLocale+MaterialRTL.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D9EBB74417CFEDE6DF6ACC051BB7617 /* NSLocale+MaterialRTL.m */; };
+		EB1F2483BDE3DA6DD7D73363DE2DDDDE /* NSString+MaterialBidi.m in Sources */ = {isa = PBXBuildFile; fileRef = 85917FDEFE31EAF2E9F7616BF29784DC /* NSString+MaterialBidi.m */; };
+		EB3F37D1FC0BC6F084726DE0E3CDC8BA /* MDCTextControlVerticalPositioningReference.h in Headers */ = {isa = PBXBuildFile; fileRef = EEA8A8FC3DB5C7CB9E7E9EFEA71BE372 /* MDCTextControlVerticalPositioningReference.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EB4BD13008C4D84B0BE3B7344B217F18 /* CAMediaTimingFunction+MDCAnimationTiming.h in Headers */ = {isa = PBXBuildFile; fileRef = FE989EE8FEEE65E5EE432F773C1BDDB1 /* CAMediaTimingFunction+MDCAnimationTiming.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ED40FCB357FA16ED6191A5C49A5D1ABC /* MDCTextControlAssistiveLabelViewLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = 6521612E09B86C542741FDD6CE03ACEC /* MDCTextControlAssistiveLabelViewLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EDC01116F69BF55A4BAB6A4C9403822E /* MDCMath.h in Headers */ = {isa = PBXBuildFile; fileRef = BA59BA2EDACF33ACC74CFEFD0FC55775 /* MDCMath.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EDC76C5A44E962D7BC974F7606CB0E4A /* MDCTextControlGradientManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 51D5413300B555F1CF1396FFE953055E /* MDCTextControlGradientManager.m */; };
+		EF8B88DA96D2B78EC05C0643C5A34382 /* MaterialTextControls+BaseTextAreas.h in Headers */ = {isa = PBXBuildFile; fileRef = 64DE0C2B60B6359DAA8EE01432F8EAF6 /* MaterialTextControls+BaseTextAreas.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F08829FA03639B955F64436F4D73CD5D /* MaterialMath.h in Headers */ = {isa = PBXBuildFile; fileRef = C4FC2070134CA70BC9E77A6C64D74BD7 /* MaterialMath.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F22AE05D425759D95F3EC21BE5291D8D /* CAMediaTimingFunction+MDCAnimationTiming.m in Sources */ = {isa = PBXBuildFile; fileRef = 9619A634FEA4C15C79628672E624A09A /* CAMediaTimingFunction+MDCAnimationTiming.m */; };
+		F557C8C73D7CDC69CDFE11DB08FDF14B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		F7CA8C3B9B8C021D91A51AD80C646491 /* MDCTextControlState.h in Headers */ = {isa = PBXBuildFile; fileRef = 9EDA65F44F1B870E624BED6DDD42D01B /* MDCTextControlState.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F9922DE0A41C26684B2FB206A115EA44 /* MDFRTL.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = E7C6468B0BDB1DB251FF4E62C26C6919 /* MDFRTL.h */; };
+		FE3F275E3341445A4AC1187A1A9A8A87 /* MDCTextControlVerticalPositioningReference.m in Sources */ = {isa = PBXBuildFile; fileRef = BB703C858B9CF51ECFEA660656A4D783 /* MDCTextControlVerticalPositioningReference.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		19C34D4D94CD1822C4DCAB58C2AC1EEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55A01F8E987A6E2F7F0ED141A1ECA406;
+			remoteInfo = MDFInternationalization;
+		};
+		1D3C082F0E424DEDDF371F4AD54597D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 472FEC22D6CD55297792C488F8DB20E2;
+			remoteInfo = HyperKYC;
+		};
+		5A66F4A0F58D4FC9CFB06D7E0E45DC3B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6D8BEE0D8F3EBF73E39C65D7634EB2CA;
+			remoteInfo = HVCrashGuard;
+		};
+		8846652FEBB30265353DCDCEFEC08DCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B4723B5744013DF08BE3A5FEAA286944;
+			remoteInfo = MaterialComponents;
+		};
+		8AC981C4E7CE6D30EA75D480AD838EF8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55A01F8E987A6E2F7F0ED141A1ECA406;
+			remoteInfo = MDFInternationalization;
+		};
+		9728FA739FEE33FC38AC4F398F463C1E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 433594BA7167A32AD677F48785129001;
+			remoteInfo = HyperSnapSDK;
+		};
+		A15D328A47418C2508392568EF5055E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6D8BEE0D8F3EBF73E39C65D7634EB2CA;
+			remoteInfo = HVCrashGuard;
+		};
+		A3E2F613AE5B875CC9BF10A96411BB31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 433594BA7167A32AD677F48785129001;
+			remoteInfo = HyperSnapSDK;
+		};
+		E5FA57AC50B9DC028F8F009821B1683F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B4723B5744013DF08BE3A5FEAA286944;
+			remoteInfo = MaterialComponents;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		788270F7B6D27D901E77389B2696DF54 /* Copy . Public Headers */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(PUBLIC_HEADERS_FOLDER_PATH)/.";
+			dstSubfolderSpec = 16;
+			files = (
+				73F9C009F9544CF08756930700AE7E17 /* MDFInternationalization.h in Copy . Public Headers */,
+				F9922DE0A41C26684B2FB206A115EA44 /* MDFRTL.h in Copy . Public Headers */,
+				73E896813B32DE5C8E360159D6B7FA3A /* NSLocale+MaterialRTL.h in Copy . Public Headers */,
+				2C7D3C2B7417056441AAA797A14BBB78 /* NSString+MaterialBidi.h in Copy . Public Headers */,
+				5C747C402DCBC0CDF01E4E0725CDE4F1 /* UIImage+MaterialRTL.h in Copy . Public Headers */,
+				CA105608589085F6A929B6CDFDF4C3F8 /* UIView+MaterialRTL.h in Copy . Public Headers */,
+			);
+			name = "Copy . Public Headers";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0150727E4F32AED259C715919E1568F4 /* MaterialTextControls+BaseTextFields.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControls+BaseTextFields.h"; path = "components/TextControls/src/BaseTextFields/MaterialTextControls+BaseTextFields.h"; sourceTree = "<group>"; };
+		0CA588FD25FD9FA3ECBE7558D407AE9B /* MDFInternationalization.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MDFInternationalization.debug.xcconfig; sourceTree = "<group>"; };
+		10427C8994C69D4BBCEE20479AB3EEE7 /* UIView+MDCTimingFunction.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+MDCTimingFunction.h"; path = "components/AnimationTiming/src/UIView+MDCTimingFunction.h"; sourceTree = "<group>"; };
+		134AE4CF1FA447DE87B9BDA8FDA47871 /* HVResources.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = HVResources.bundle; path = Core/HVResources.bundle; sourceTree = "<group>"; };
+		14F4BFDBE18D56F784830BD7780AAADD /* MaterialTextControlsPrivate+BaseStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControlsPrivate+BaseStyle.h"; path = "components/private/TextControlsPrivate/src/BaseStyle/MaterialTextControlsPrivate+BaseStyle.h"; sourceTree = "<group>"; };
+		191338A816C2CFC9E0478DD825F52872 /* MDCTextControlAssistiveLabelView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlAssistiveLabelView.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlAssistiveLabelView.h; sourceTree = "<group>"; };
+		1D96BEBF5FCF589499874310357C5C01 /* MDCTextControlHorizontalPositioning.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlHorizontalPositioning.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlHorizontalPositioning.h; sourceTree = "<group>"; };
+		1E979CC79BA224F8EEC3FDB1F27CD6EE /* HyperKYCResources.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = HyperKYCResources.bundle; path = CrashGuard/HyperKYCResources.bundle; sourceTree = "<group>"; };
+		21391ABEB093D6505C96C24A75AD7CA9 /* Pods-SimpleKYCApp-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SimpleKYCApp-acknowledgements.plist"; sourceTree = "<group>"; };
+		21F9D3C03E62B784047C3BBA6ED6BFDA /* MDCTextControlAssistiveLabelViewLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlAssistiveLabelViewLayout.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlAssistiveLabelViewLayout.m; sourceTree = "<group>"; };
+		230E333CFD15ABF920B6B7E2A59842C9 /* MDCBaseTextFieldLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextFieldLayout.h; path = components/private/TextControlsPrivate/src/TextFields/MDCBaseTextFieldLayout.h; sourceTree = "<group>"; };
+		25197E2B7397A78C17415710A2752A7E /* MDCTextControlLabelBehavior.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlLabelBehavior.h; path = components/TextControls/src/Enums/MDCTextControlLabelBehavior.h; sourceTree = "<group>"; };
+		26997496D551C9318B49F810A9800581 /* Pods-SimpleKYCApp-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SimpleKYCApp-acknowledgements.markdown"; sourceTree = "<group>"; };
+		288EFD2C8E9DA09F35AB1A82EC51822D /* Pods-SimpleKYCApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SimpleKYCApp.debug.xcconfig"; sourceTree = "<group>"; };
+		2ADBC9B5911BCD5C89C623FA879791CC /* MDFInternationalization-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MDFInternationalization-umbrella.h"; sourceTree = "<group>"; };
+		2EFDFE1DA8208A973D1A1B5084849FDE /* HyperSnapSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HyperSnapSDK.release.xcconfig; sourceTree = "<group>"; };
+		2F6DC8C47DA3AE49EE1B6AC53B9C9998 /* MDCTextControlVerticalPositioningReferenceOutlined.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlVerticalPositioningReferenceOutlined.m; path = components/private/TextControlsPrivate/src/OutlinedStyle/MDCTextControlVerticalPositioningReferenceOutlined.m; sourceTree = "<group>"; };
+		316C273E06DC9A98CF33B49A08DEC63F /* MDCTextControlVerticalPositioningReferenceBase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlVerticalPositioningReferenceBase.m; path = components/private/TextControlsPrivate/src/BaseStyle/MDCTextControlVerticalPositioningReferenceBase.m; sourceTree = "<group>"; };
+		3321268E51BE8F83EE57328A1F7C4703 /* MaterialTextControls+OutlinedTextFields.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControls+OutlinedTextFields.h"; path = "components/TextControls/src/OutlinedTextFields/MaterialTextControls+OutlinedTextFields.h"; sourceTree = "<group>"; };
+		34E75B7A2B66F46D1DFC9FC72EB1284E /* MDCTextControlTextFieldSideViewAlignment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlTextFieldSideViewAlignment.h; path = components/private/TextControlsPrivate/src/TextFields/MDCTextControlTextFieldSideViewAlignment.h; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3940F4D535CDFE2BDF88C0170AEA1017 /* HyperKYC.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = HyperKYC.xcframework; path = CrashGuard/HyperKYC.xcframework; sourceTree = "<group>"; };
+		39740AFC42FB336C724D2EC4215DB59A /* MDFInternationalization-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MDFInternationalization-Info.plist"; sourceTree = "<group>"; };
+		3A5B395656B92223A22FF411540DC1F2 /* MDCTextControlStyleBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlStyleBase.h; path = components/private/TextControlsPrivate/src/BaseStyle/MDCTextControlStyleBase.h; sourceTree = "<group>"; };
+		3B85B138869197B635EE8ACB4F46F7D6 /* MDCBaseTextFieldDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextFieldDelegate.h; path = components/TextControls/src/BaseTextFields/MDCBaseTextFieldDelegate.h; sourceTree = "<group>"; };
+		434FAC0AAABFE16D7B5631DB42ABB6A4 /* MaterialComponents-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MaterialComponents-umbrella.h"; sourceTree = "<group>"; };
+		4383A3E80BFF0EC459EF54B399ECF72A /* MaterialComponents.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MaterialComponents.debug.xcconfig; sourceTree = "<group>"; };
+		43FFABD6E264A5EB06F3D2245D73C74A /* MDFInternationalization.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MDFInternationalization.modulemap; sourceTree = "<group>"; };
+		47553B4FC109F4ABA71724DD048B71D5 /* MaterialComponents-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MaterialComponents-Info.plist"; sourceTree = "<group>"; };
+		48B642D29DDBA9443E13708642B44668 /* HyperSnapSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HyperSnapSDK.debug.xcconfig; sourceTree = "<group>"; };
+		4AFEEA68D4FA96703B26B8CFED488B58 /* MDCAvailability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCAvailability.h; path = components/Availability/src/MDCAvailability.h; sourceTree = "<group>"; };
+		4E0703BD6983929C5E5EDDD0030FB8F8 /* MaterialTextControlsPrivate+Shared.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControlsPrivate+Shared.h"; path = "components/private/TextControlsPrivate/src/Shared/MaterialTextControlsPrivate+Shared.h"; sourceTree = "<group>"; };
+		5008D595FE177020CFB638E383C72CAA /* HyperSnapSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "HyperSnapSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		51A22DA005D64A38CE7078C6B871A0AE /* MDCTextControlPlaceholderSupport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlPlaceholderSupport.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlPlaceholderSupport.m; sourceTree = "<group>"; };
+		51D5413300B555F1CF1396FFE953055E /* MDCTextControlGradientManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlGradientManager.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlGradientManager.m; sourceTree = "<group>"; };
+		522F04AFBCEB0B28DD7DB22FA13FE5CB /* MDFRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDFRTL.m; path = Sources/MDFRTL.m; sourceTree = "<group>"; };
+		53D63B25278F3B68D5390D5DEDB66236 /* MDCTextControlGradientManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlGradientManager.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlGradientManager.h; sourceTree = "<group>"; };
+		56CA648A51DE2B49AF670F3AC20E4AC1 /* Pods-SimpleKYCApp-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SimpleKYCApp-dummy.m"; sourceTree = "<group>"; };
+		572C9A0ABE85D646C0EBD35BF18F59CB /* MDCTextControlHorizontalPositioningReference.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlHorizontalPositioningReference.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlHorizontalPositioningReference.m; sourceTree = "<group>"; };
+		5A9013344A656D84799D8ED8499E7104 /* MDCBaseTextAreaDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextAreaDelegate.h; path = components/TextControls/src/BaseTextAreas/MDCBaseTextAreaDelegate.h; sourceTree = "<group>"; };
+		5ADC25F24BA1E925C314286F4FFDEC0C /* MDCTextControlAssistiveLabelDrawPriority.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlAssistiveLabelDrawPriority.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlAssistiveLabelDrawPriority.h; sourceTree = "<group>"; };
+		5B7F43C1803CDBC4F5980659BE117A4E /* MDCTextControlLabelAnimation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlLabelAnimation.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlLabelAnimation.m; sourceTree = "<group>"; };
+		5DD1BF0955A7EF23D1E3B29F440C9397 /* MaterialComponents-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MaterialComponents-prefix.pch"; sourceTree = "<group>"; };
+		60009BEB9EE89088059588B7BBAF4C79 /* MaterialTextControlsPrivate+OutlinedStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControlsPrivate+OutlinedStyle.h"; path = "components/private/TextControlsPrivate/src/OutlinedStyle/MaterialTextControlsPrivate+OutlinedStyle.h"; sourceTree = "<group>"; };
+		62E385374A1EE51A6CFC5DC355E38F27 /* Pods-SimpleKYCApp-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SimpleKYCApp-resources.sh"; sourceTree = "<group>"; };
+		6475CCA67A8BC9C4BA1B608A2F59C2AC /* UIImage+MaterialRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+MaterialRTL.h"; path = "Sources/UIImage+MaterialRTL.h"; sourceTree = "<group>"; };
+		64DE0C2B60B6359DAA8EE01432F8EAF6 /* MaterialTextControls+BaseTextAreas.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControls+BaseTextAreas.h"; path = "components/TextControls/src/BaseTextAreas/MaterialTextControls+BaseTextAreas.h"; sourceTree = "<group>"; };
+		64F57A8C77D4D00F53F634C3BFBFAED4 /* MDCTextControlSideViewSupport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlSideViewSupport.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlSideViewSupport.m; sourceTree = "<group>"; };
+		6520D10859F9FF41E1E3334AF6F6EAE6 /* MaterialTextControls+Enums.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControls+Enums.h"; path = "components/TextControls/src/Enums/MaterialTextControls+Enums.h"; sourceTree = "<group>"; };
+		6521612E09B86C542741FDD6CE03ACEC /* MDCTextControlAssistiveLabelViewLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlAssistiveLabelViewLayout.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlAssistiveLabelViewLayout.h; sourceTree = "<group>"; };
+		657E488074227A4FBDB3C57DA4952826 /* MaterialAvailability.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialAvailability.h; path = components/Availability/src/MaterialAvailability.h; sourceTree = "<group>"; };
+		65BC5B81BA66C81131CF0B70F56CD43F /* Pods-SimpleKYCApp-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SimpleKYCApp-Info.plist"; sourceTree = "<group>"; };
+		678CEBBC387401C4296C60A109AB2A99 /* MDCBaseTextAreaTextView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextAreaTextView.h; path = components/TextControls/src/BaseTextAreas/private/MDCBaseTextAreaTextView.h; sourceTree = "<group>"; };
+		679878CC814BAB7AEF71C8D1FF252C25 /* MDCTextControlAssistiveLabelView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlAssistiveLabelView.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlAssistiveLabelView.m; sourceTree = "<group>"; };
+		687D1D24B4C311C79A3769D6D540C5B7 /* MaterialTextControls+OutlinedTextAreas.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControls+OutlinedTextAreas.h"; path = "components/TextControls/src/OutlinedTextAreas/MaterialTextControls+OutlinedTextAreas.h"; sourceTree = "<group>"; };
+		6A1F176E276F4086922ACBD96E3A9B22 /* MaterialComponents.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MaterialComponents.modulemap; sourceTree = "<group>"; };
+		6D9EBB74417CFEDE6DF6ACC051BB7617 /* NSLocale+MaterialRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSLocale+MaterialRTL.m"; path = "Sources/NSLocale+MaterialRTL.m"; sourceTree = "<group>"; };
+		72C4B3E630A14B526D66DE3A04EA6FB6 /* MDCTextControlVerticalPositioningReferenceOutlined.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlVerticalPositioningReferenceOutlined.h; path = components/private/TextControlsPrivate/src/OutlinedStyle/MDCTextControlVerticalPositioningReferenceOutlined.h; sourceTree = "<group>"; };
+		75B50DF5CEE74EAF8378305A19AD39E6 /* UIView+MDCTimingFunction.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MDCTimingFunction.m"; path = "components/AnimationTiming/src/UIView+MDCTimingFunction.m"; sourceTree = "<group>"; };
+		766D1030D92533D8ED50F31F3947728D /* HVCrashGuard.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HVCrashGuard.release.xcconfig; sourceTree = "<group>"; };
+		792134FEC5DE747385E497952482F3B4 /* MDCBaseTextArea.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCBaseTextArea.m; path = components/TextControls/src/BaseTextAreas/MDCBaseTextArea.m; sourceTree = "<group>"; };
+		7C9226D4347BD36307DDB882D9CF68AD /* MDCBaseTextField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextField.h; path = components/TextControls/src/BaseTextFields/MDCBaseTextField.h; sourceTree = "<group>"; };
+		7C9EDE51C9BBBBFF3525CCA152B1F897 /* HVCrashGuard.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = HVCrashGuard.xcframework; sourceTree = "<group>"; };
+		7DF3F8A37172B413A4E47AE3453DC71A /* MaterialAnimationTiming.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialAnimationTiming.h; path = components/AnimationTiming/src/MaterialAnimationTiming.h; sourceTree = "<group>"; };
+		7ED867AD88DF6EB46E94195515F6FAEC /* MDCTextControlLabelSupport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlLabelSupport.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlLabelSupport.m; sourceTree = "<group>"; };
+		809DA41AD7EA22682AD606F4A7F220B5 /* MDCOutlinedTextArea.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOutlinedTextArea.m; path = components/TextControls/src/OutlinedTextAreas/MDCOutlinedTextArea.m; sourceTree = "<group>"; };
+		811E08499A4A35425BCD8A1EE5AF1C34 /* Pods-SimpleKYCApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SimpleKYCApp.release.xcconfig"; sourceTree = "<group>"; };
+		8394476DAD28F5D20D38AB68E7B47ADD /* Pods-SimpleKYCApp-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SimpleKYCApp-umbrella.h"; sourceTree = "<group>"; };
+		83B6801B86EAD30CE74B8C1D7DEF3D1D /* MDCBaseTextAreaLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextAreaLayout.h; path = components/TextControls/src/BaseTextAreas/private/MDCBaseTextAreaLayout.h; sourceTree = "<group>"; };
+		83C5987CFDABBF4F5EFD4AE5184D7837 /* MDCTextControlPlaceholderSupport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlPlaceholderSupport.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlPlaceholderSupport.h; sourceTree = "<group>"; };
+		85917FDEFE31EAF2E9F7616BF29784DC /* NSString+MaterialBidi.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSString+MaterialBidi.m"; path = "Sources/NSString+MaterialBidi.m"; sourceTree = "<group>"; };
+		882C5287BAE86BD009FF7A820FD87A0C /* HyperSnapSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = HyperSnapSDK.xcframework; path = Core/HyperSnapSDK.xcframework; sourceTree = "<group>"; };
+		888A713716AFF2BF3E1288B1CEE44C1B /* MDCBaseTextField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCBaseTextField.m; path = components/TextControls/src/BaseTextFields/MDCBaseTextField.m; sourceTree = "<group>"; };
+		88FE1E2ED20DE49FF9F27A25800996C9 /* MDCTextControlSideViewSupport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlSideViewSupport.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlSideViewSupport.h; sourceTree = "<group>"; };
+		8D9170DB2F000B24E1073F02A1264ABD /* Pods-SimpleKYCApp */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SimpleKYCApp"; path = Pods_SimpleKYCApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FAB4D2D18798B2BAFD26C745A90AE48 /* Pods-SimpleKYCApp.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SimpleKYCApp.modulemap"; sourceTree = "<group>"; };
+		90150438A09A621AF569D4E55ECF64BB /* MaterialComponents.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MaterialComponents.release.xcconfig; sourceTree = "<group>"; };
+		92A1BA4847AAE35F4F2BD5921A471CBE /* UIView+MaterialRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+MaterialRTL.h"; path = "Sources/UIView+MaterialRTL.h"; sourceTree = "<group>"; };
+		9619A634FEA4C15C79628672E624A09A /* CAMediaTimingFunction+MDCAnimationTiming.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "CAMediaTimingFunction+MDCAnimationTiming.m"; path = "components/AnimationTiming/src/CAMediaTimingFunction+MDCAnimationTiming.m"; sourceTree = "<group>"; };
+		979FC93447238554DB2EB4FC8CA1ADE6 /* MDCOutlinedTextArea.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOutlinedTextArea.h; path = components/TextControls/src/OutlinedTextAreas/MDCOutlinedTextArea.h; sourceTree = "<group>"; };
+		991AAF3BF5D3DF03A9E039188E4C31EC /* HVCrashGuard-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "HVCrashGuard-xcframeworks.sh"; sourceTree = "<group>"; };
+		992943CE621106CAD49742EA23F7CC55 /* MDCTextControl.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControl.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControl.m; sourceTree = "<group>"; };
+		9A2AC0B8BAC6EF061EBC28825653DF99 /* MDFInternationalization */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MDFInternationalization; path = MDFInternationalization.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9DEE55B41E72A4EFC7C0894DAE3E276C /* MDFInternationalization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFInternationalization.h; path = Sources/MDFInternationalization.h; sourceTree = "<group>"; };
+		9EDA65F44F1B870E624BED6DDD42D01B /* MDCTextControlState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlState.h; path = components/TextControls/src/Enums/MDCTextControlState.h; sourceTree = "<group>"; };
+		A13145E9CE0CEBCCEBFCD79119B6E8CF /* MDCOutlinedTextField.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCOutlinedTextField.m; path = components/TextControls/src/OutlinedTextFields/MDCOutlinedTextField.m; sourceTree = "<group>"; };
+		A1F5101A4746D59D27F58F7B35654E70 /* NSString+MaterialBidi.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSString+MaterialBidi.h"; path = "Sources/NSString+MaterialBidi.h"; sourceTree = "<group>"; };
+		A31B3C82584144FB8A9B044B2BA3B23A /* MDCTextControlLabelSupport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlLabelSupport.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlLabelSupport.h; sourceTree = "<group>"; };
+		A32A7389EA5CE1CADF122007B7BEC0B5 /* Pods-SimpleKYCApp-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SimpleKYCApp-frameworks.sh"; sourceTree = "<group>"; };
+		A34157B3708EDB7D17422B3D92F591D2 /* MaterialComponents */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MaterialComponents; path = MaterialComponents.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A616682222E7ABCDE1F912CBCF2D30F8 /* MDCBaseTextArea.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCBaseTextArea.h; path = components/TextControls/src/BaseTextAreas/MDCBaseTextArea.h; sourceTree = "<group>"; };
+		A7EB32E4F130064E61DE651756FC7787 /* UIView+MaterialRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+MaterialRTL.m"; path = "Sources/UIView+MaterialRTL.m"; sourceTree = "<group>"; };
+		AF7DD40BFB9B2F38EAD431B58C8F7C9B /* MDCTextControlStyleBase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlStyleBase.m; path = components/private/TextControlsPrivate/src/BaseStyle/MDCTextControlStyleBase.m; sourceTree = "<group>"; };
+		B0347711E7E163725C413145FBDF78E3 /* MDCTextControlVerticalPositioningReferenceBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlVerticalPositioningReferenceBase.h; path = components/private/TextControlsPrivate/src/BaseStyle/MDCTextControlVerticalPositioningReferenceBase.h; sourceTree = "<group>"; };
+		B1A016F65D65E9F26A332C0D97EC1AC8 /* HyperKYC-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "HyperKYC-xcframeworks.sh"; sourceTree = "<group>"; };
+		B2588E74A999D2BA530205E94453B341 /* MDFInternationalization-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MDFInternationalization-dummy.m"; sourceTree = "<group>"; };
+		B31B39B42C498E2BB3E2F0347D7E280B /* MDCTextControlState.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlState.m; path = components/TextControls/src/Enums/MDCTextControlState.m; sourceTree = "<group>"; };
+		B3A754A65D9A3506CF49F9CDAF3F863B /* HVCrashGuard.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HVCrashGuard.debug.xcconfig; sourceTree = "<group>"; };
+		B6B570CBDAA147DDC63B0A44E76264EC /* MaterialComponents-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MaterialComponents-dummy.m"; sourceTree = "<group>"; };
+		B7CFAA6A7EC2C99DB1630273F729130A /* NSLocale+MaterialRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSLocale+MaterialRTL.h"; path = "Sources/NSLocale+MaterialRTL.h"; sourceTree = "<group>"; };
+		BA59BA2EDACF33ACC74CFEFD0FC55775 /* MDCMath.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCMath.h; path = components/private/Math/src/MDCMath.h; sourceTree = "<group>"; };
+		BB703C858B9CF51ECFEA660656A4D783 /* MDCTextControlVerticalPositioningReference.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlVerticalPositioningReference.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlVerticalPositioningReference.m; sourceTree = "<group>"; };
+		BB979DAED24B580654021F5AE8B875CA /* MaterialTextControlsPrivate+TextFields.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MaterialTextControlsPrivate+TextFields.h"; path = "components/private/TextControlsPrivate/src/TextFields/MaterialTextControlsPrivate+TextFields.h"; sourceTree = "<group>"; };
+		C041506C4439D4C832E1BBCDF7D02928 /* MDCOutlinedTextField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCOutlinedTextField.h; path = components/TextControls/src/OutlinedTextFields/MDCOutlinedTextField.h; sourceTree = "<group>"; };
+		C17041218EE3AB57EA5141BD57D321A5 /* MDCTextControlLabelAnimation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlLabelAnimation.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlLabelAnimation.h; sourceTree = "<group>"; };
+		C42DE45D2711AE6DFE747BCB86EE51D5 /* MDCBaseTextAreaLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCBaseTextAreaLayout.m; path = components/TextControls/src/BaseTextAreas/private/MDCBaseTextAreaLayout.m; sourceTree = "<group>"; };
+		C4FC2070134CA70BC9E77A6C64D74BD7 /* MaterialMath.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MaterialMath.h; path = components/private/Math/src/MaterialMath.h; sourceTree = "<group>"; };
+		CA474499E169FE233973DBD281C4FDD3 /* MDCTextControlStyleOutlined.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlStyleOutlined.h; path = components/private/TextControlsPrivate/src/OutlinedStyle/MDCTextControlStyleOutlined.h; sourceTree = "<group>"; };
+		CDB086BD1A904AA4AB6DCC74AFEC4203 /* UIImage+MaterialRTL.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+MaterialRTL.m"; path = "Sources/UIImage+MaterialRTL.m"; sourceTree = "<group>"; };
+		CE7FFA9FD3225CDDA3F51E0A0417380A /* MDCTextControlHorizontalPositioningReference.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlHorizontalPositioningReference.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlHorizontalPositioningReference.h; sourceTree = "<group>"; };
+		CF25ED8D84CD3634D32E040E38891505 /* UIBezierPath+MDCTextControlStyle.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIBezierPath+MDCTextControlStyle.h"; path = "components/private/TextControlsPrivate/src/Shared/UIBezierPath+MDCTextControlStyle.h"; sourceTree = "<group>"; };
+		D0543C4DD7580F64A6B5111E151B78E8 /* UIBezierPath+MDCTextControlStyle.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIBezierPath+MDCTextControlStyle.m"; path = "components/private/TextControlsPrivate/src/Shared/UIBezierPath+MDCTextControlStyle.m"; sourceTree = "<group>"; };
+		D29AE1942A482CE219BB62D75444A467 /* MDFInternationalization-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MDFInternationalization-prefix.pch"; sourceTree = "<group>"; };
+		D2F0E4AE087A37BADE3E58FDD245F62B /* MDCBaseTextAreaTextView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCBaseTextAreaTextView.m; path = components/TextControls/src/BaseTextAreas/private/MDCBaseTextAreaTextView.m; sourceTree = "<group>"; };
+		D33CA765EA5D4BA2626B4A359FE58A0F /* MDCBaseTextFieldLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCBaseTextFieldLayout.m; path = components/private/TextControlsPrivate/src/TextFields/MDCBaseTextFieldLayout.m; sourceTree = "<group>"; };
+		D747C10F9586B402B7BA1D71799E103E /* MDFInternationalization.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MDFInternationalization.release.xcconfig; sourceTree = "<group>"; };
+		D841102C8B0FA4C7B57FF03B6853E19C /* HyperKYC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HyperKYC.release.xcconfig; sourceTree = "<group>"; };
+		DA679132BE44CEFD956C3FD22C0632BE /* HyperKYC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = HyperKYC.debug.xcconfig; sourceTree = "<group>"; };
+		DBC19499A5324AC3C94E50FDDE49B77B /* MDCTextControlColorViewModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlColorViewModel.m; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlColorViewModel.m; sourceTree = "<group>"; };
+		E0044ABB74460E306774A2E81C603F6B /* MDCTextControlTextField.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlTextField.h; path = components/private/TextControlsPrivate/src/TextFields/MDCTextControlTextField.h; sourceTree = "<group>"; };
+		E7C6468B0BDB1DB251FF4E62C26C6919 /* MDFRTL.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDFRTL.h; path = Sources/MDFRTL.h; sourceTree = "<group>"; };
+		EEA8A8FC3DB5C7CB9E7E9EFEA71BE372 /* MDCTextControlVerticalPositioningReference.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlVerticalPositioningReference.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlVerticalPositioningReference.h; sourceTree = "<group>"; };
+		EF93802C5ED61ED47FAF9C938CB0F9FE /* MDCTextControlStyleOutlined.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MDCTextControlStyleOutlined.m; path = components/private/TextControlsPrivate/src/OutlinedStyle/MDCTextControlStyleOutlined.m; sourceTree = "<group>"; };
+		F96F5539B654E59ACBBAE935B89B4FC4 /* MDCTextControl.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControl.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControl.h; sourceTree = "<group>"; };
+		F981E2F1EDCAD6B55D1E4BD95E84D399 /* MaterialMathDummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MaterialMathDummy.m; path = components/private/Math/src/MaterialMathDummy.m; sourceTree = "<group>"; };
+		FCF413870652608E3EAC4218614DF368 /* MDCTextControlColorViewModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MDCTextControlColorViewModel.h; path = components/private/TextControlsPrivate/src/Shared/MDCTextControlColorViewModel.h; sourceTree = "<group>"; };
+		FE989EE8FEEE65E5EE432F773C1BDDB1 /* CAMediaTimingFunction+MDCAnimationTiming.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CAMediaTimingFunction+MDCAnimationTiming.h"; path = "components/AnimationTiming/src/CAMediaTimingFunction+MDCAnimationTiming.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A58A8FDB66BA61124C9BCCE5C0F87C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3074176C0992017FAE765C14F269A35 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8FF8F6188822B03F26FD9AF5E8FF20F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F557C8C73D7CDC69CDFE11DB08FDF14B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4EFFEA9D0A320D3AE0E12A9CD27F27E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F6F3F6A9885D924FEFA9AF1CE888E67 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02A02A999271061B5E20DE9548098DFB /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B1A016F65D65E9F26A332C0D97EC1AC8 /* HyperKYC-xcframeworks.sh */,
+				DA679132BE44CEFD956C3FD22C0632BE /* HyperKYC.debug.xcconfig */,
+				D841102C8B0FA4C7B57FF03B6853E19C /* HyperKYC.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/HyperKYC";
+			sourceTree = "<group>";
+		};
+		0E5F86E4C195F2BA96C8A2612C40B70B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4065C6E064831165397984C80B06E1A1 /* HVCrashGuard */,
+				2DD79A582E81CDF54C00C7F44FF55511 /* HyperKYC */,
+				89A96C5440665602F2599FDD7E84FDBD /* HyperSnapSDK */,
+				68F90EE1C58A7B4EA146C2B66F736B98 /* MaterialComponents */,
+				4BA2610B39742003FD2D5B06A59D3603 /* MDFInternationalization */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		1013A0B0CEBFEFFAFDF193F450BC9C38 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				43FFABD6E264A5EB06F3D2245D73C74A /* MDFInternationalization.modulemap */,
+				B2588E74A999D2BA530205E94453B341 /* MDFInternationalization-dummy.m */,
+				39740AFC42FB336C724D2EC4215DB59A /* MDFInternationalization-Info.plist */,
+				D29AE1942A482CE219BB62D75444A467 /* MDFInternationalization-prefix.pch */,
+				2ADBC9B5911BCD5C89C623FA879791CC /* MDFInternationalization-umbrella.h */,
+				0CA588FD25FD9FA3ECBE7558D407AE9B /* MDFInternationalization.debug.xcconfig */,
+				D747C10F9586B402B7BA1D71799E103E /* MDFInternationalization.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MDFInternationalization";
+			sourceTree = "<group>";
+		};
+		2123650AEE4B232B1596494ECDEA5546 /* Pods-SimpleKYCApp */ = {
+			isa = PBXGroup;
+			children = (
+				8FAB4D2D18798B2BAFD26C745A90AE48 /* Pods-SimpleKYCApp.modulemap */,
+				26997496D551C9318B49F810A9800581 /* Pods-SimpleKYCApp-acknowledgements.markdown */,
+				21391ABEB093D6505C96C24A75AD7CA9 /* Pods-SimpleKYCApp-acknowledgements.plist */,
+				56CA648A51DE2B49AF670F3AC20E4AC1 /* Pods-SimpleKYCApp-dummy.m */,
+				A32A7389EA5CE1CADF122007B7BEC0B5 /* Pods-SimpleKYCApp-frameworks.sh */,
+				65BC5B81BA66C81131CF0B70F56CD43F /* Pods-SimpleKYCApp-Info.plist */,
+				62E385374A1EE51A6CFC5DC355E38F27 /* Pods-SimpleKYCApp-resources.sh */,
+				8394476DAD28F5D20D38AB68E7B47ADD /* Pods-SimpleKYCApp-umbrella.h */,
+				288EFD2C8E9DA09F35AB1A82EC51822D /* Pods-SimpleKYCApp.debug.xcconfig */,
+				811E08499A4A35425BCD8A1EE5AF1C34 /* Pods-SimpleKYCApp.release.xcconfig */,
+			);
+			name = "Pods-SimpleKYCApp";
+			path = "Target Support Files/Pods-SimpleKYCApp";
+			sourceTree = "<group>";
+		};
+		2600A4E52DFE5CBFBB5879D09235DFA6 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				991AAF3BF5D3DF03A9E039188E4C31EC /* HVCrashGuard-xcframeworks.sh */,
+				B3A754A65D9A3506CF49F9CDAF3F863B /* HVCrashGuard.debug.xcconfig */,
+				766D1030D92533D8ED50F31F3947728D /* HVCrashGuard.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/HVCrashGuard";
+			sourceTree = "<group>";
+		};
+		2A5F4988A82BD8426D4657B97E8DAE40 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				134AE4CF1FA447DE87B9BDA8FDA47871 /* HVResources.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		2DD79A582E81CDF54C00C7F44FF55511 /* HyperKYC */ = {
+			isa = PBXGroup;
+			children = (
+				ACFC72D565EF76B8B0C4AA6E9FABB071 /* CrashGuard */,
+				02A02A999271061B5E20DE9548098DFB /* Support Files */,
+			);
+			name = HyperKYC;
+			path = HyperKYC;
+			sourceTree = "<group>";
+		};
+		36CD0ACAF7F04B7B1F9B0909DB0EAA42 /* private */ = {
+			isa = PBXGroup;
+			children = (
+				D012F266E8A17A7C8E5D81272BE8C23E /* Math */,
+				B47B6126683679E43B608234BE91D9F6 /* TextControlsPrivate+BaseStyle */,
+				80236830E9C9927FAB1E92B2E4EE6601 /* TextControlsPrivate+OutlinedStyle */,
+				4B83F3EF3802AE50F36E125A95B8597C /* TextControlsPrivate+Shared */,
+				60897F48D2B645BF45844DD021CCD818 /* TextControlsPrivate+TextFields */,
+			);
+			name = private;
+			sourceTree = "<group>";
+		};
+		39222E09699A4A95E9B931E035AF4CD0 /* TextControls+Enums */ = {
+			isa = PBXGroup;
+			children = (
+				6520D10859F9FF41E1E3334AF6F6EAE6 /* MaterialTextControls+Enums.h */,
+				25197E2B7397A78C17415710A2752A7E /* MDCTextControlLabelBehavior.h */,
+				9EDA65F44F1B870E624BED6DDD42D01B /* MDCTextControlState.h */,
+				B31B39B42C498E2BB3E2F0347D7E280B /* MDCTextControlState.m */,
+			);
+			name = "TextControls+Enums";
+			sourceTree = "<group>";
+		};
+		4065C6E064831165397984C80B06E1A1 /* HVCrashGuard */ = {
+			isa = PBXGroup;
+			children = (
+				F0B616B6BA92C60D7522C20DE3DF7EC7 /* Frameworks */,
+				2600A4E52DFE5CBFBB5879D09235DFA6 /* Support Files */,
+			);
+			name = HVCrashGuard;
+			path = HVCrashGuard;
+			sourceTree = "<group>";
+		};
+		4B83F3EF3802AE50F36E125A95B8597C /* TextControlsPrivate+Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4E0703BD6983929C5E5EDDD0030FB8F8 /* MaterialTextControlsPrivate+Shared.h */,
+				F96F5539B654E59ACBBAE935B89B4FC4 /* MDCTextControl.h */,
+				992943CE621106CAD49742EA23F7CC55 /* MDCTextControl.m */,
+				5ADC25F24BA1E925C314286F4FFDEC0C /* MDCTextControlAssistiveLabelDrawPriority.h */,
+				191338A816C2CFC9E0478DD825F52872 /* MDCTextControlAssistiveLabelView.h */,
+				679878CC814BAB7AEF71C8D1FF252C25 /* MDCTextControlAssistiveLabelView.m */,
+				6521612E09B86C542741FDD6CE03ACEC /* MDCTextControlAssistiveLabelViewLayout.h */,
+				21F9D3C03E62B784047C3BBA6ED6BFDA /* MDCTextControlAssistiveLabelViewLayout.m */,
+				FCF413870652608E3EAC4218614DF368 /* MDCTextControlColorViewModel.h */,
+				DBC19499A5324AC3C94E50FDDE49B77B /* MDCTextControlColorViewModel.m */,
+				53D63B25278F3B68D5390D5DEDB66236 /* MDCTextControlGradientManager.h */,
+				51D5413300B555F1CF1396FFE953055E /* MDCTextControlGradientManager.m */,
+				1D96BEBF5FCF589499874310357C5C01 /* MDCTextControlHorizontalPositioning.h */,
+				CE7FFA9FD3225CDDA3F51E0A0417380A /* MDCTextControlHorizontalPositioningReference.h */,
+				572C9A0ABE85D646C0EBD35BF18F59CB /* MDCTextControlHorizontalPositioningReference.m */,
+				C17041218EE3AB57EA5141BD57D321A5 /* MDCTextControlLabelAnimation.h */,
+				5B7F43C1803CDBC4F5980659BE117A4E /* MDCTextControlLabelAnimation.m */,
+				A31B3C82584144FB8A9B044B2BA3B23A /* MDCTextControlLabelSupport.h */,
+				7ED867AD88DF6EB46E94195515F6FAEC /* MDCTextControlLabelSupport.m */,
+				83C5987CFDABBF4F5EFD4AE5184D7837 /* MDCTextControlPlaceholderSupport.h */,
+				51A22DA005D64A38CE7078C6B871A0AE /* MDCTextControlPlaceholderSupport.m */,
+				88FE1E2ED20DE49FF9F27A25800996C9 /* MDCTextControlSideViewSupport.h */,
+				64F57A8C77D4D00F53F634C3BFBFAED4 /* MDCTextControlSideViewSupport.m */,
+				EEA8A8FC3DB5C7CB9E7E9EFEA71BE372 /* MDCTextControlVerticalPositioningReference.h */,
+				BB703C858B9CF51ECFEA660656A4D783 /* MDCTextControlVerticalPositioningReference.m */,
+				CF25ED8D84CD3634D32E040E38891505 /* UIBezierPath+MDCTextControlStyle.h */,
+				D0543C4DD7580F64A6B5111E151B78E8 /* UIBezierPath+MDCTextControlStyle.m */,
+			);
+			name = "TextControlsPrivate+Shared";
+			sourceTree = "<group>";
+		};
+		4BA2610B39742003FD2D5B06A59D3603 /* MDFInternationalization */ = {
+			isa = PBXGroup;
+			children = (
+				9DEE55B41E72A4EFC7C0894DAE3E276C /* MDFInternationalization.h */,
+				E7C6468B0BDB1DB251FF4E62C26C6919 /* MDFRTL.h */,
+				522F04AFBCEB0B28DD7DB22FA13FE5CB /* MDFRTL.m */,
+				B7CFAA6A7EC2C99DB1630273F729130A /* NSLocale+MaterialRTL.h */,
+				6D9EBB74417CFEDE6DF6ACC051BB7617 /* NSLocale+MaterialRTL.m */,
+				A1F5101A4746D59D27F58F7B35654E70 /* NSString+MaterialBidi.h */,
+				85917FDEFE31EAF2E9F7616BF29784DC /* NSString+MaterialBidi.m */,
+				6475CCA67A8BC9C4BA1B608A2F59C2AC /* UIImage+MaterialRTL.h */,
+				CDB086BD1A904AA4AB6DCC74AFEC4203 /* UIImage+MaterialRTL.m */,
+				92A1BA4847AAE35F4F2BD5921A471CBE /* UIView+MaterialRTL.h */,
+				A7EB32E4F130064E61DE651756FC7787 /* UIView+MaterialRTL.m */,
+				1013A0B0CEBFEFFAFDF193F450BC9C38 /* Support Files */,
+			);
+			name = MDFInternationalization;
+			path = MDFInternationalization;
+			sourceTree = "<group>";
+		};
+		5D42289FFE738F061578612F5D6AE87F /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2123650AEE4B232B1596494ECDEA5546 /* Pods-SimpleKYCApp */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		5F1BEC0D0735267E5A6CD3452692A049 /* AnimationTiming */ = {
+			isa = PBXGroup;
+			children = (
+				FE989EE8FEEE65E5EE432F773C1BDDB1 /* CAMediaTimingFunction+MDCAnimationTiming.h */,
+				9619A634FEA4C15C79628672E624A09A /* CAMediaTimingFunction+MDCAnimationTiming.m */,
+				7DF3F8A37172B413A4E47AE3453DC71A /* MaterialAnimationTiming.h */,
+				10427C8994C69D4BBCEE20479AB3EEE7 /* UIView+MDCTimingFunction.h */,
+				75B50DF5CEE74EAF8378305A19AD39E6 /* UIView+MDCTimingFunction.m */,
+			);
+			name = AnimationTiming;
+			sourceTree = "<group>";
+		};
+		60897F48D2B645BF45844DD021CCD818 /* TextControlsPrivate+TextFields */ = {
+			isa = PBXGroup;
+			children = (
+				BB979DAED24B580654021F5AE8B875CA /* MaterialTextControlsPrivate+TextFields.h */,
+				230E333CFD15ABF920B6B7E2A59842C9 /* MDCBaseTextFieldLayout.h */,
+				D33CA765EA5D4BA2626B4A359FE58A0F /* MDCBaseTextFieldLayout.m */,
+				E0044ABB74460E306774A2E81C603F6B /* MDCTextControlTextField.h */,
+				34E75B7A2B66F46D1DFC9FC72EB1284E /* MDCTextControlTextFieldSideViewAlignment.h */,
+			);
+			name = "TextControlsPrivate+TextFields";
+			sourceTree = "<group>";
+		};
+		68F90EE1C58A7B4EA146C2B66F736B98 /* MaterialComponents */ = {
+			isa = PBXGroup;
+			children = (
+				5F1BEC0D0735267E5A6CD3452692A049 /* AnimationTiming */,
+				93F381680E35A58369878CB49CD415DC /* Availability */,
+				36CD0ACAF7F04B7B1F9B0909DB0EAA42 /* private */,
+				6E4D8C92952AFF9D1DDEEFE29BB00B73 /* Support Files */,
+				A4CEE111C69EF0629F08DCB40B65BCD3 /* TextControls+BaseTextAreas */,
+				A485BB17F00846F20589FE91714C85D8 /* TextControls+BaseTextFields */,
+				39222E09699A4A95E9B931E035AF4CD0 /* TextControls+Enums */,
+				83008A48053E99B3CB6609EAD7D71161 /* TextControls+OutlinedTextAreas */,
+				B698981FD149B4672DED49FF4829EFA1 /* TextControls+OutlinedTextFields */,
+			);
+			name = MaterialComponents;
+			path = MaterialComponents;
+			sourceTree = "<group>";
+		};
+		6E4D8C92952AFF9D1DDEEFE29BB00B73 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6A1F176E276F4086922ACBD96E3A9B22 /* MaterialComponents.modulemap */,
+				B6B570CBDAA147DDC63B0A44E76264EC /* MaterialComponents-dummy.m */,
+				47553B4FC109F4ABA71724DD048B71D5 /* MaterialComponents-Info.plist */,
+				5DD1BF0955A7EF23D1E3B29F440C9397 /* MaterialComponents-prefix.pch */,
+				434FAC0AAABFE16D7B5631DB42ABB6A4 /* MaterialComponents-umbrella.h */,
+				4383A3E80BFF0EC459EF54B399ECF72A /* MaterialComponents.debug.xcconfig */,
+				90150438A09A621AF569D4E55ECF64BB /* MaterialComponents.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MaterialComponents";
+			sourceTree = "<group>";
+		};
+		6F52BDED68D72CA25FC648BC29C25439 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1E979CC79BA224F8EEC3FDB1F27CD6EE /* HyperKYCResources.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		80236830E9C9927FAB1E92B2E4EE6601 /* TextControlsPrivate+OutlinedStyle */ = {
+			isa = PBXGroup;
+			children = (
+				60009BEB9EE89088059588B7BBAF4C79 /* MaterialTextControlsPrivate+OutlinedStyle.h */,
+				CA474499E169FE233973DBD281C4FDD3 /* MDCTextControlStyleOutlined.h */,
+				EF93802C5ED61ED47FAF9C938CB0F9FE /* MDCTextControlStyleOutlined.m */,
+				72C4B3E630A14B526D66DE3A04EA6FB6 /* MDCTextControlVerticalPositioningReferenceOutlined.h */,
+				2F6DC8C47DA3AE49EE1B6AC53B9C9998 /* MDCTextControlVerticalPositioningReferenceOutlined.m */,
+			);
+			name = "TextControlsPrivate+OutlinedStyle";
+			sourceTree = "<group>";
+		};
+		83008A48053E99B3CB6609EAD7D71161 /* TextControls+OutlinedTextAreas */ = {
+			isa = PBXGroup;
+			children = (
+				687D1D24B4C311C79A3769D6D540C5B7 /* MaterialTextControls+OutlinedTextAreas.h */,
+				979FC93447238554DB2EB4FC8CA1ADE6 /* MDCOutlinedTextArea.h */,
+				809DA41AD7EA22682AD606F4A7F220B5 /* MDCOutlinedTextArea.m */,
+			);
+			name = "TextControls+OutlinedTextAreas";
+			sourceTree = "<group>";
+		};
+		89A96C5440665602F2599FDD7E84FDBD /* HyperSnapSDK */ = {
+			isa = PBXGroup;
+			children = (
+				DFB696E8063A27A298BD3F7AE5C99B54 /* Core */,
+				9E038C630BE96572ECDC59F66B0D205B /* Support Files */,
+			);
+			name = HyperSnapSDK;
+			path = HyperSnapSDK;
+			sourceTree = "<group>";
+		};
+		93F381680E35A58369878CB49CD415DC /* Availability */ = {
+			isa = PBXGroup;
+			children = (
+				657E488074227A4FBDB3C57DA4952826 /* MaterialAvailability.h */,
+				4AFEEA68D4FA96703B26B8CFED488B58 /* MDCAvailability.h */,
+			);
+			name = Availability;
+			sourceTree = "<group>";
+		};
+		9E038C630BE96572ECDC59F66B0D205B /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				5008D595FE177020CFB638E383C72CAA /* HyperSnapSDK-xcframeworks.sh */,
+				48B642D29DDBA9443E13708642B44668 /* HyperSnapSDK.debug.xcconfig */,
+				2EFDFE1DA8208A973D1A1B5084849FDE /* HyperSnapSDK.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/HyperSnapSDK";
+			sourceTree = "<group>";
+		};
+		A485BB17F00846F20589FE91714C85D8 /* TextControls+BaseTextFields */ = {
+			isa = PBXGroup;
+			children = (
+				0150727E4F32AED259C715919E1568F4 /* MaterialTextControls+BaseTextFields.h */,
+				7C9226D4347BD36307DDB882D9CF68AD /* MDCBaseTextField.h */,
+				888A713716AFF2BF3E1288B1CEE44C1B /* MDCBaseTextField.m */,
+				3B85B138869197B635EE8ACB4F46F7D6 /* MDCBaseTextFieldDelegate.h */,
+			);
+			name = "TextControls+BaseTextFields";
+			sourceTree = "<group>";
+		};
+		A4CEE111C69EF0629F08DCB40B65BCD3 /* TextControls+BaseTextAreas */ = {
+			isa = PBXGroup;
+			children = (
+				64DE0C2B60B6359DAA8EE01432F8EAF6 /* MaterialTextControls+BaseTextAreas.h */,
+				A616682222E7ABCDE1F912CBCF2D30F8 /* MDCBaseTextArea.h */,
+				792134FEC5DE747385E497952482F3B4 /* MDCBaseTextArea.m */,
+				5A9013344A656D84799D8ED8499E7104 /* MDCBaseTextAreaDelegate.h */,
+				83B6801B86EAD30CE74B8C1D7DEF3D1D /* MDCBaseTextAreaLayout.h */,
+				C42DE45D2711AE6DFE747BCB86EE51D5 /* MDCBaseTextAreaLayout.m */,
+				678CEBBC387401C4296C60A109AB2A99 /* MDCBaseTextAreaTextView.h */,
+				D2F0E4AE087A37BADE3E58FDD245F62B /* MDCBaseTextAreaTextView.m */,
+			);
+			name = "TextControls+BaseTextAreas";
+			sourceTree = "<group>";
+		};
+		ACFC72D565EF76B8B0C4AA6E9FABB071 /* CrashGuard */ = {
+			isa = PBXGroup;
+			children = (
+				D871E5627BD133B7F54D47C24FC5991E /* Frameworks */,
+				6F52BDED68D72CA25FC648BC29C25439 /* Resources */,
+			);
+			name = CrashGuard;
+			sourceTree = "<group>";
+		};
+		B47B6126683679E43B608234BE91D9F6 /* TextControlsPrivate+BaseStyle */ = {
+			isa = PBXGroup;
+			children = (
+				14F4BFDBE18D56F784830BD7780AAADD /* MaterialTextControlsPrivate+BaseStyle.h */,
+				3A5B395656B92223A22FF411540DC1F2 /* MDCTextControlStyleBase.h */,
+				AF7DD40BFB9B2F38EAD431B58C8F7C9B /* MDCTextControlStyleBase.m */,
+				B0347711E7E163725C413145FBDF78E3 /* MDCTextControlVerticalPositioningReferenceBase.h */,
+				316C273E06DC9A98CF33B49A08DEC63F /* MDCTextControlVerticalPositioningReferenceBase.m */,
+			);
+			name = "TextControlsPrivate+BaseStyle";
+			sourceTree = "<group>";
+		};
+		B698981FD149B4672DED49FF4829EFA1 /* TextControls+OutlinedTextFields */ = {
+			isa = PBXGroup;
+			children = (
+				3321268E51BE8F83EE57328A1F7C4703 /* MaterialTextControls+OutlinedTextFields.h */,
+				C041506C4439D4C832E1BBCDF7D02928 /* MDCOutlinedTextField.h */,
+				A13145E9CE0CEBCCEBFCD79119B6E8CF /* MDCOutlinedTextField.m */,
+			);
+			name = "TextControls+OutlinedTextFields";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				0E5F86E4C195F2BA96C8A2612C40B70B /* Pods */,
+				E1F0F93245FCE5DF10AB748525A1D817 /* Products */,
+				5D42289FFE738F061578612F5D6AE87F /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D012F266E8A17A7C8E5D81272BE8C23E /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				C4FC2070134CA70BC9E77A6C64D74BD7 /* MaterialMath.h */,
+				F981E2F1EDCAD6B55D1E4BD95E84D399 /* MaterialMathDummy.m */,
+				BA59BA2EDACF33ACC74CFEFD0FC55775 /* MDCMath.h */,
+			);
+			name = Math;
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D871E5627BD133B7F54D47C24FC5991E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3940F4D535CDFE2BDF88C0170AEA1017 /* HyperKYC.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DFB696E8063A27A298BD3F7AE5C99B54 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EEBFF41B3A7141FDF37DFC33074C9CF1 /* Frameworks */,
+				2A5F4988A82BD8426D4657B97E8DAE40 /* Resources */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		E1F0F93245FCE5DF10AB748525A1D817 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A34157B3708EDB7D17422B3D92F591D2 /* MaterialComponents */,
+				9A2AC0B8BAC6EF061EBC28825653DF99 /* MDFInternationalization */,
+				8D9170DB2F000B24E1073F02A1264ABD /* Pods-SimpleKYCApp */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		EEBFF41B3A7141FDF37DFC33074C9CF1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				882C5287BAE86BD009FF7A820FD87A0C /* HyperSnapSDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F0B616B6BA92C60D7522C20DE3DF7EC7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7C9EDE51C9BBBBFF3525CCA152B1F897 /* HVCrashGuard.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		133949293C4B52181243C63E412FB519 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB4BD13008C4D84B0BE3B7344B217F18 /* CAMediaTimingFunction+MDCAnimationTiming.h in Headers */,
+				4CF6D9062D7B36F1E353F2954D990A31 /* MaterialAnimationTiming.h in Headers */,
+				81E71BC148A6173C209A05DDABDAFA18 /* MaterialAvailability.h in Headers */,
+				B5E180EADE2AE10A0B6FD2353E22E521 /* MaterialComponents-umbrella.h in Headers */,
+				F08829FA03639B955F64436F4D73CD5D /* MaterialMath.h in Headers */,
+				EF8B88DA96D2B78EC05C0643C5A34382 /* MaterialTextControls+BaseTextAreas.h in Headers */,
+				DD288E2233505B4ABC49AF17651028DF /* MaterialTextControls+BaseTextFields.h in Headers */,
+				39BC09F3B0B33682AA1FA5C74401D2EE /* MaterialTextControls+Enums.h in Headers */,
+				E48DF8AE974BF013BB3185DCC7D12952 /* MaterialTextControls+OutlinedTextAreas.h in Headers */,
+				6A33EE14B5AF3899BD8AE8C0EB38E2E5 /* MaterialTextControls+OutlinedTextFields.h in Headers */,
+				5F50C913C7D423523F165DD49B5E1EA4 /* MaterialTextControlsPrivate+BaseStyle.h in Headers */,
+				757505EB35FA238227EF6144EBC167E8 /* MaterialTextControlsPrivate+OutlinedStyle.h in Headers */,
+				2E1327A6E5469366D752229C4B3CAB2A /* MaterialTextControlsPrivate+Shared.h in Headers */,
+				D99EDD9D1680FCF57B98B3D825744234 /* MaterialTextControlsPrivate+TextFields.h in Headers */,
+				12A008C2230A6B15A0B156D5C63590A8 /* MDCAvailability.h in Headers */,
+				5E177A86169012FB8A6ACAEDF4088A8E /* MDCBaseTextArea.h in Headers */,
+				70122EE14C3E73FB4B4E49FED9431899 /* MDCBaseTextAreaDelegate.h in Headers */,
+				D6C8522146813904BBED340F5614478F /* MDCBaseTextAreaLayout.h in Headers */,
+				42D360BCE3AD44E82EA3E3C3D3CA43DC /* MDCBaseTextAreaTextView.h in Headers */,
+				0036D8EB446BCE68E9D3E4A9E4A0348E /* MDCBaseTextField.h in Headers */,
+				B3D0F085FFACAD79155AC9868EBBCC2A /* MDCBaseTextFieldDelegate.h in Headers */,
+				6B903EFD098A3C8AE4BB9942DA1E0F3D /* MDCBaseTextFieldLayout.h in Headers */,
+				EDC01116F69BF55A4BAB6A4C9403822E /* MDCMath.h in Headers */,
+				7BBC08D0CF0DB40E445DEEB862A6FDE3 /* MDCOutlinedTextArea.h in Headers */,
+				DF189CE716D9054357FE3F718C48C033 /* MDCOutlinedTextField.h in Headers */,
+				2A8BFB08C2A9D2C22AF3813A8C2CDBC2 /* MDCTextControl.h in Headers */,
+				46F8BA06A7AA02E039F4D80372D83E73 /* MDCTextControlAssistiveLabelDrawPriority.h in Headers */,
+				B45022DA466D97DA5DDFD7B86F390083 /* MDCTextControlAssistiveLabelView.h in Headers */,
+				ED40FCB357FA16ED6191A5C49A5D1ABC /* MDCTextControlAssistiveLabelViewLayout.h in Headers */,
+				AA474704CBF927F48EBAAEFCA03A6C13 /* MDCTextControlColorViewModel.h in Headers */,
+				B7D714B426BDDB5FE5CF3D37A998482E /* MDCTextControlGradientManager.h in Headers */,
+				4F6F439D40C3F7CC742903638D84E54D /* MDCTextControlHorizontalPositioning.h in Headers */,
+				66167E1B92026C83B54D7197FA8E1F37 /* MDCTextControlHorizontalPositioningReference.h in Headers */,
+				77DEDACC53474B09BA18ED8AF34D67E2 /* MDCTextControlLabelAnimation.h in Headers */,
+				484AF7EC741FC28FCB932D8B983865AC /* MDCTextControlLabelBehavior.h in Headers */,
+				7B48A67B66C0259F452B2AC361405087 /* MDCTextControlLabelSupport.h in Headers */,
+				544B1CDBA6A64A4625CD016CBC7C05C8 /* MDCTextControlPlaceholderSupport.h in Headers */,
+				B44EC47EA5D369C948FF86442EB92994 /* MDCTextControlSideViewSupport.h in Headers */,
+				F7CA8C3B9B8C021D91A51AD80C646491 /* MDCTextControlState.h in Headers */,
+				8D42B3038AF5BE6E2D7BC7EA4CCC2064 /* MDCTextControlStyleBase.h in Headers */,
+				8E54BF4450D01F6B04600D17E8BF332F /* MDCTextControlStyleOutlined.h in Headers */,
+				0897BCB742282806A19E1FEB4CF65A36 /* MDCTextControlTextField.h in Headers */,
+				4660E52E5F80332DC72BE138E1CD1D42 /* MDCTextControlTextFieldSideViewAlignment.h in Headers */,
+				EB3F37D1FC0BC6F084726DE0E3CDC8BA /* MDCTextControlVerticalPositioningReference.h in Headers */,
+				34B450ACDFA8AD095CEB503411F124D4 /* MDCTextControlVerticalPositioningReferenceBase.h in Headers */,
+				2F9ACB17801005D3CA7F8E0A55AE010D /* MDCTextControlVerticalPositioningReferenceOutlined.h in Headers */,
+				41D1F90E43678D5E490D9D6751C42A63 /* UIBezierPath+MDCTextControlStyle.h in Headers */,
+				935872AA0F7E17AE9CBA7C03DC917D71 /* UIView+MDCTimingFunction.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E4A249EF225B1C356BD9E844A77FBEB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20CB4F1A1BAF06AF4FD3CCA106FE868A /* MDFInternationalization.h in Headers */,
+				8AC5BF962E222E146E8C106341E6A9EB /* MDFInternationalization-umbrella.h in Headers */,
+				39BF890C59D7F267F89160F61CCE2AB3 /* MDFRTL.h in Headers */,
+				79B7BD6193C4DCE292FECCD7C630B562 /* NSLocale+MaterialRTL.h in Headers */,
+				18C37D959261292BB484BBE950F63C35 /* NSString+MaterialBidi.h in Headers */,
+				A18A5057F1999579BDC94EF6F76A1C88 /* UIImage+MaterialRTL.h in Headers */,
+				DCC8D423840D355C287A20318C70EB68 /* UIView+MaterialRTL.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D73A0C7AC23B94AEBB1F1D329052161 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12561D6E7807CE8D3B5240E3F411017A /* Pods-SimpleKYCApp-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8521A754CCC22EF4A329809BA279265 /* Build configuration list for PBXNativeTarget "MDFInternationalization" */;
+			buildPhases = (
+				2E4A249EF225B1C356BD9E844A77FBEB /* Headers */,
+				788270F7B6D27D901E77389B2696DF54 /* Copy . Public Headers */,
+				4C5C7267455DA57B4802F3E900B647DD /* Sources */,
+				3A58A8FDB66BA61124C9BCCE5C0F87C7 /* Frameworks */,
+				BC6CACBBA9751C494D7193829E871C51 /* Resources */,
+				C0969CACD5B99EEC5C944F4B29624D25 /* Create Symlinks to Header Folders */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MDFInternationalization;
+			productName = MDFInternationalization;
+			productReference = 9A2AC0B8BAC6EF061EBC28825653DF99 /* MDFInternationalization */;
+			productType = "com.apple.product-type.framework";
+		};
+		A0F2FEAD5B2B5B5D5FB372A5C16C4F4D /* Pods-SimpleKYCApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 294A6213F74761F7CCD9B3A42CEE7D6D /* Build configuration list for PBXNativeTarget "Pods-SimpleKYCApp" */;
+			buildPhases = (
+				5D73A0C7AC23B94AEBB1F1D329052161 /* Headers */,
+				A3ACB92914B84DAAD59557395E21BD23 /* Sources */,
+				D4EFFEA9D0A320D3AE0E12A9CD27F27E /* Frameworks */,
+				9CFA710C8E1D00B0D15E6AAA741A8B0B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				382B9CEA800A8ADED4ABE3EB4BEDB756 /* PBXTargetDependency */,
+				DDA26E4382E52B21A1001C28A02EE22D /* PBXTargetDependency */,
+				1737D14602D0F56F5BC0B2A9655A01C6 /* PBXTargetDependency */,
+				1325FC7882CA37DF79C2EF62B30D10CC /* PBXTargetDependency */,
+				31A1158BC7BA9DB7D448C188F6296432 /* PBXTargetDependency */,
+			);
+			name = "Pods-SimpleKYCApp";
+			productName = Pods_SimpleKYCApp;
+			productReference = 8D9170DB2F000B24E1073F02A1264ABD /* Pods-SimpleKYCApp */;
+			productType = "com.apple.product-type.framework";
+		};
+		B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 249F2274C179832F172970ABE93CADAA /* Build configuration list for PBXNativeTarget "MaterialComponents" */;
+			buildPhases = (
+				133949293C4B52181243C63E412FB519 /* Headers */,
+				7D8E1EE9CADBC3F8E4059E75DB67C393 /* Sources */,
+				A8FF8F6188822B03F26FD9AF5E8FF20F /* Frameworks */,
+				C8F2579C17EA80D7F565246DC4AFA5A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				56298CE0781FA54BF10C1C55322A61F2 /* PBXTargetDependency */,
+			);
+			name = MaterialComponents;
+			productName = MaterialComponents;
+			productReference = A34157B3708EDB7D17422B3D92F591D2 /* MaterialComponents */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E1F0F93245FCE5DF10AB748525A1D817 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6D8BEE0D8F3EBF73E39C65D7634EB2CA /* HVCrashGuard */,
+				472FEC22D6CD55297792C488F8DB20E2 /* HyperKYC */,
+				433594BA7167A32AD677F48785129001 /* HyperSnapSDK */,
+				B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */,
+				55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */,
+				A0F2FEAD5B2B5B5D5FB372A5C16C4F4D /* Pods-SimpleKYCApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9CFA710C8E1D00B0D15E6AAA741A8B0B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC6CACBBA9751C494D7193829E871C51 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8F2579C17EA80D7F565246DC4AFA5A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		30163D8801A99E8372975E6E45367C8E /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/HVCrashGuard/HVCrashGuard-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/HVCrashGuard/HVCrashGuard-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/HVCrashGuard/HVCrashGuard-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3C6573D604D8E282055C2FB95EB94F7B /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/HyperSnapSDK/HyperSnapSDK-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/HyperSnapSDK/HyperSnapSDK-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/HyperSnapSDK/HyperSnapSDK-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		593695400A6215B11919819945F7BFBB /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/HyperKYC/HyperKYC-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/HyperKYC/HyperKYC-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/HyperKYC/HyperKYC-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C0969CACD5B99EEC5C944F4B29624D25 /* Create Symlinks to Header Folders */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Create Symlinks to Header Folders";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$CONFIGURATION_BUILD_DIR/$WRAPPER_NAME\" || exit 1\nif [ ! -d Versions ]; then\n  # Not a versioned framework, so no need to do anything\n  exit 0\nfi\n\npublic_path=\"${PUBLIC_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$public_path\" ]; then\n  ln -fs \"${PUBLIC_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$public_path\"\nfi\n\nprivate_path=\"${PRIVATE_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$private_path\" ]; then\n  ln -fs \"${PRIVATE_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$private_path\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4C5C7267455DA57B4802F3E900B647DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				447925A1D78437C82076B8053B48AF03 /* MDFInternationalization-dummy.m in Sources */,
+				3406432755F9342C56EDBAC43D465D38 /* MDFRTL.m in Sources */,
+				EAFA80ECF3539BDD7D7B091B95E9C80E /* NSLocale+MaterialRTL.m in Sources */,
+				EB1F2483BDE3DA6DD7D73363DE2DDDDE /* NSString+MaterialBidi.m in Sources */,
+				D653540F315B12E397FB05F441FF38EB /* UIImage+MaterialRTL.m in Sources */,
+				A9ADF32E47914CD33E594B048639231B /* UIView+MaterialRTL.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D8E1EE9CADBC3F8E4059E75DB67C393 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F22AE05D425759D95F3EC21BE5291D8D /* CAMediaTimingFunction+MDCAnimationTiming.m in Sources */,
+				B6784CBF71413D878372B91C163CDDFA /* MaterialComponents-dummy.m in Sources */,
+				A462ED2318B9E3BF4A968596B980368A /* MaterialMathDummy.m in Sources */,
+				D5AA925A30C82E00899D5C61529328C9 /* MDCBaseTextArea.m in Sources */,
+				16AF213C8D78750278C82A1F08D6385F /* MDCBaseTextAreaLayout.m in Sources */,
+				B0F5946832EA2A23B65A9423AAD5AA80 /* MDCBaseTextAreaTextView.m in Sources */,
+				D24589BE9BA40ACF8E235E6D063EAD82 /* MDCBaseTextField.m in Sources */,
+				B23156209AEC342C1535F1577845F899 /* MDCBaseTextFieldLayout.m in Sources */,
+				BD1925B8C875728272ACBA7526F27D80 /* MDCOutlinedTextArea.m in Sources */,
+				35DEE824216C5DEF0C4F404339E85E4F /* MDCOutlinedTextField.m in Sources */,
+				303D25514AE53A42C432A9B02BF24A4D /* MDCTextControl.m in Sources */,
+				2327EADCDDAF33B2E79B7E3DD5D0ACF5 /* MDCTextControlAssistiveLabelView.m in Sources */,
+				8F41FFA6B93B63238DF9ED8E105922DC /* MDCTextControlAssistiveLabelViewLayout.m in Sources */,
+				A11CA3D7CD018CC02416BBB603F7078E /* MDCTextControlColorViewModel.m in Sources */,
+				EDC76C5A44E962D7BC974F7606CB0E4A /* MDCTextControlGradientManager.m in Sources */,
+				35A3A13DB7D5B7FD54E2E9046C3FF9D1 /* MDCTextControlHorizontalPositioningReference.m in Sources */,
+				1F5586BB80487B186A75FC93D9104F37 /* MDCTextControlLabelAnimation.m in Sources */,
+				BC2760F02FD81177ADC385E881EE3508 /* MDCTextControlLabelSupport.m in Sources */,
+				4B0F5538B4225CB225C665FEE9B824BE /* MDCTextControlPlaceholderSupport.m in Sources */,
+				6E961E828600AC1072C2584F2EF8526A /* MDCTextControlSideViewSupport.m in Sources */,
+				5E72029E8A7068ED5361DDC70B716E28 /* MDCTextControlState.m in Sources */,
+				748E25F5CD4880B6D9C09BD8A102339B /* MDCTextControlStyleBase.m in Sources */,
+				02FDF0BB1D4CF7DF1B0A2FB6275BCCA7 /* MDCTextControlStyleOutlined.m in Sources */,
+				FE3F275E3341445A4AC1187A1A9A8A87 /* MDCTextControlVerticalPositioningReference.m in Sources */,
+				62F1D5BE4500275A1B913BC8A6AF76EB /* MDCTextControlVerticalPositioningReferenceBase.m in Sources */,
+				50DA259D3B5FA5023A97BCECA77825D7 /* MDCTextControlVerticalPositioningReferenceOutlined.m in Sources */,
+				A5FB1F4E927F1754D28A17CB750B73B8 /* UIBezierPath+MDCTextControlStyle.m in Sources */,
+				4EDBFE4778AD0702C25D0F68C884FF88 /* UIView+MDCTimingFunction.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A3ACB92914B84DAAD59557395E21BD23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C92E67A71C2F121E706599A4F4542E9 /* Pods-SimpleKYCApp-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1325FC7882CA37DF79C2EF62B30D10CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MDFInternationalization;
+			target = 55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */;
+			targetProxy = 8AC981C4E7CE6D30EA75D480AD838EF8 /* PBXContainerItemProxy */;
+		};
+		1737D14602D0F56F5BC0B2A9655A01C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HyperSnapSDK;
+			target = 433594BA7167A32AD677F48785129001 /* HyperSnapSDK */;
+			targetProxy = 9728FA739FEE33FC38AC4F398F463C1E /* PBXContainerItemProxy */;
+		};
+		31A1158BC7BA9DB7D448C188F6296432 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MaterialComponents;
+			target = B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */;
+			targetProxy = 8846652FEBB30265353DCDCEFEC08DCF /* PBXContainerItemProxy */;
+		};
+		33168503B60307BCB2B2219A528DF9A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MaterialComponents;
+			target = B4723B5744013DF08BE3A5FEAA286944 /* MaterialComponents */;
+			targetProxy = E5FA57AC50B9DC028F8F009821B1683F /* PBXContainerItemProxy */;
+		};
+		382B9CEA800A8ADED4ABE3EB4BEDB756 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HVCrashGuard;
+			target = 6D8BEE0D8F3EBF73E39C65D7634EB2CA /* HVCrashGuard */;
+			targetProxy = 5A66F4A0F58D4FC9CFB06D7E0E45DC3B /* PBXContainerItemProxy */;
+		};
+		56298CE0781FA54BF10C1C55322A61F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MDFInternationalization;
+			target = 55A01F8E987A6E2F7F0ED141A1ECA406 /* MDFInternationalization */;
+			targetProxy = 19C34D4D94CD1822C4DCAB58C2AC1EEE /* PBXContainerItemProxy */;
+		};
+		60AF5ACFA84C8E985B6DB1A0983BF6FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HVCrashGuard;
+			target = 6D8BEE0D8F3EBF73E39C65D7634EB2CA /* HVCrashGuard */;
+			targetProxy = A15D328A47418C2508392568EF5055E2 /* PBXContainerItemProxy */;
+		};
+		DC0F68EABA7E54B6FD17E6ACA733D2B5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HyperSnapSDK;
+			target = 433594BA7167A32AD677F48785129001 /* HyperSnapSDK */;
+			targetProxy = A3E2F613AE5B875CC9BF10A96411BB31 /* PBXContainerItemProxy */;
+		};
+		DDA26E4382E52B21A1001C28A02EE22D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HyperKYC;
+			target = 472FEC22D6CD55297792C488F8DB20E2 /* HyperKYC */;
+			targetProxy = 1D3C082F0E424DEDDF371F4AD54597D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D83A292E9ABE942456E444B39EA5D13 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 48B642D29DDBA9443E13708642B44668 /* HyperSnapSDK.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3BD9495942D134B44160E2E88428A41E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CA588FD25FD9FA3ECBE7558D407AE9B /* MDFInternationalization.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MDFInternationalization/MDFInternationalization-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization.modulemap";
+				PRODUCT_MODULE_NAME = MDFInternationalization;
+				PRODUCT_NAME = MDFInternationalization;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		4DE5D57B8768A0AD257260F49B0C4274 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 766D1030D92533D8ED50F31F3947728D /* HVCrashGuard.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7B250DB09728CD0FAFC8A9C019882CCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D747C10F9586B402B7BA1D71799E103E /* MDFInternationalization.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MDFInternationalization/MDFInternationalization-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MDFInternationalization/MDFInternationalization.modulemap";
+				PRODUCT_MODULE_NAME = MDFInternationalization;
+				PRODUCT_NAME = MDFInternationalization;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		9F034ECC57BA3CAACCE2F83208F5475F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2EFDFE1DA8208A973D1A1B5084849FDE /* HyperSnapSDK.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A70F77465C8B881A419E0BE9E802FAEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D841102C8B0FA4C7B57FF03B6853E19C /* HyperKYC.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AFB6EE4DEF4D0E8E4E71572FA0FB52A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 288EFD2C8E9DA09F35AB1A82EC51822D /* Pods-SimpleKYCApp.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B6B00EBA731E849090CD91FB02E6F77D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 90150438A09A621AF569D4E55ECF64BB /* MaterialComponents.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MaterialComponents/MaterialComponents-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MaterialComponents/MaterialComponents-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MaterialComponents/MaterialComponents.modulemap";
+				PRODUCT_MODULE_NAME = MaterialComponents;
+				PRODUCT_NAME = MaterialComponents;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C3209ECB8410C9F0E6609EA373C7F6EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA679132BE44CEFD956C3FD22C0632BE /* HyperKYC.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F6292731AFBF3FADA705CD58DB6886B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4383A3E80BFF0EC459EF54B399ECF72A /* MaterialComponents.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MaterialComponents/MaterialComponents-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MaterialComponents/MaterialComponents-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MaterialComponents/MaterialComponents.modulemap";
+				PRODUCT_MODULE_NAME = MaterialComponents;
+				PRODUCT_NAME = MaterialComponents;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F8BBB0519C9DC28488DA3A144BA1F6FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 811E08499A4A35425BCD8A1EE5AF1C34 /* Pods-SimpleKYCApp.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SimpleKYCApp/Pods-SimpleKYCApp.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		FE0587BA165BAF8E19B2564F97590AAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3A754A65D9A3506CF49F9CDAF3F863B /* HVCrashGuard.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		249F2274C179832F172970ABE93CADAA /* Build configuration list for PBXNativeTarget "MaterialComponents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6292731AFBF3FADA705CD58DB6886B7 /* Debug */,
+				B6B00EBA731E849090CD91FB02E6F77D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		294A6213F74761F7CCD9B3A42CEE7D6D /* Build configuration list for PBXNativeTarget "Pods-SimpleKYCApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AFB6EE4DEF4D0E8E4E71572FA0FB52A0 /* Debug */,
+				F8BBB0519C9DC28488DA3A144BA1F6FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
+				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		61EA72E692AA3E8A7EF97C6D8CB3FF65 /* Build configuration list for PBXAggregateTarget "HyperKYC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3209ECB8410C9F0E6609EA373C7F6EA /* Debug */,
+				A70F77465C8B881A419E0BE9E802FAEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1705A6C495E7DC5548F0616C1DF7EED /* Build configuration list for PBXAggregateTarget "HVCrashGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE0587BA165BAF8E19B2564F97590AAF /* Debug */,
+				4DE5D57B8768A0AD257260F49B0C4274 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8521A754CCC22EF4A329809BA279265 /* Build configuration list for PBXNativeTarget "MDFInternationalization" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BD9495942D134B44160E2E88428A41E /* Debug */,
+				7B250DB09728CD0FAFC8A9C019882CCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED118D34889DA82CC37D62F5FFC66925 /* Build configuration list for PBXAggregateTarget "HyperSnapSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D83A292E9ABE942456E444B39EA5D13 /* Debug */,
+				9F034ECC57BA3CAACCE2F83208F5475F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
